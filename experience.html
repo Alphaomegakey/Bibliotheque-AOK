@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L’expérience AOK</title>
+<meta name="description" content="Ce que vous vivez avec Alpha Omega Key : une approche qui part de votre histoire, puis le détail de l’inscription, de la liste d’attente, de l’Édition Fondatrice et du Protocole Complet NeuroKey.">
+<meta property="og:title" content="Alpha Omega Key">
+<meta property="og:description" content="Ce que vous vivez avec Alpha Omega Key : une approche qui part de votre histoire, puis le détail de l’inscription, de la liste d’attente, de l’Édition Fondatrice et du Protocole Complet NeuroKey.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0a1613">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Mrs+Saint+Delafield&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#0a1613; --night-2:#102320;
+  --gold:#e9b44c; --saffron:#ffc24d;
+  --ivory:#fbf8f2; --navy:#13213c;
+  --gold-ink:#8a6d2e; --gold-line:#b8995a;
+  --serif:"Newsreader","Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --sans:"Jost","Helvetica Neue",Arial,sans-serif;
+  --script:"Mrs Saint Delafield","Snell Roundhand","Segoe Script",cursive;
+  --win:clamp(40px,14.6vw,300px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--night);color:var(--ivory);font-family:var(--sans);font-weight:400;line-height:1.6;-webkit-font-smoothing:antialiased}
+body.light{background:var(--ivory);color:var(--navy);color-scheme:light}
+[hidden]{display:none!important}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--saffron);outline-offset:3px}
+body.light :focus-visible{outline-color:var(--navy)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.logo{display:inline-flex;align-items:center;gap:clamp(12px,1.6vw,20px);text-decoration:none;color:var(--gold)}
+.logo-a{font-weight:300;font-size:clamp(1.9rem,3.2vw,2.6rem);letter-spacing:.28em;line-height:1;padding-left:.1em}
+.logo-sep{width:1px;align-self:stretch;min-height:30px;background:currentColor;opacity:.7}
+.logo-n{font-weight:400;font-size:clamp(.62rem,.9vw,.76rem);letter-spacing:.34em;line-height:1.55;text-transform:uppercase;color:var(--ivory)}
+.tag{margin-top:10px;font-size:clamp(.62rem,.9vw,.76rem);letter-spacing:.34em;text-transform:uppercase;color:var(--ivory);opacity:.92}
+.light .logo{color:var(--navy)}
+.light .logo-n,.light .tag{color:var(--navy)}
+.light .logo-sep{opacity:.5}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:inherit;font-weight:500;font-size:1rem;color:#1c1608;background:var(--saffron);border:0;border-radius:8px;padding:0 26px;min-height:54px;cursor:pointer;text-decoration:none;white-space:nowrap;transition:background .2s,transform .2s}
+.btn:hover{background:#ffd07a}
+.btn:active{transform:translateY(1px)}
+.btn-s{min-height:42px;padding:0 18px;font-size:.92rem}
+
+.topbar{display:flex;justify-content:space-between;align-items:flex-start;gap:14px 32px;flex-wrap:wrap}
+.sitenav{display:flex;flex-wrap:wrap;align-items:center;gap:6px clamp(18px,2.4vw,34px);padding-top:6px}
+.sitenav a:not(.btn){font-size:.98rem;letter-spacing:.03em;text-decoration:none;padding:6px 0;border-bottom:1px solid transparent;transition:border-color .2s}
+.sitenav a:not(.btn):hover{border-bottom-color:currentColor}
+.sitenav a[aria-current=page]{border-bottom-color:var(--gold)}
+.light .sitenav a[aria-current=page]{border-bottom-color:var(--gold-line)}
+
+.join{background:var(--night-2);color:var(--ivory);color-scheme:dark;text-align:center;padding:clamp(48px,7vw,88px) clamp(20px,5vw,48px) clamp(44px,6vw,72px)}
+.join h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.8rem,3.4vw,2.6rem);line-height:1.15;text-wrap:balance}
+.join p.s{margin:14px auto 28px;max-width:30rem;font-weight:300;color:rgba(251,248,242,.85)}
+
+.sitefoot{background:var(--night-2);color:var(--ivory);color-scheme:dark}
+.foot-grid{max-width:1100px;margin:0 auto;padding:clamp(36px,5vw,56px) clamp(20px,5vw,40px) 28px;display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:32px clamp(24px,4vw,56px);border-top:1px solid rgba(233,180,76,.3)}
+.join + .foot-grid{border-top:1px solid rgba(233,180,76,.3)}
+.sitefoot .logo{color:var(--gold)}
+.sitefoot .logo-n,.sitefoot .tag{color:var(--ivory)}
+.foot-brand .addr{margin-top:18px;font-size:.92rem;font-weight:300;color:rgba(251,248,242,.78)}
+.foot-grid h2{font-family:var(--sans);font-weight:500;font-size:.9rem;letter-spacing:.04em;color:var(--gold);margin-bottom:12px}
+.foot-grid ul{list-style:none;display:grid;gap:4px}
+.foot-grid a{text-underline-offset:4px;font-weight:300}
+.foot-grid a:hover{text-decoration:underline}
+.soc{display:inline-flex;align-items:center;gap:10px;text-decoration:none;padding:5px 0}
+.soc svg{width:22px;height:22px;flex:none}
+.legal{max-width:1100px;margin:0 auto;padding:0 clamp(20px,5vw,40px) 36px;font-size:.82rem;font-weight:300;color:rgba(251,248,242,.6)}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+
+.legal a{text-underline-offset:3px}
+.cc-open{font:inherit;color:inherit;background:none;border:0;padding:0;margin-left:18px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.cc-open:focus-visible{outline:2px solid var(--saffron);outline-offset:3px}
+
+
+.pagehead{max-width:1100px;margin:0 auto;padding:clamp(22px,3vw,34px) clamp(18px,4vw,40px)}
+.wrap{max-width:62rem;margin:0 auto;padding:0 clamp(20px,5vw,48px)}
+.xhead{padding:clamp(44px,8vw,96px) 0 clamp(36px,5vw,60px);max-width:46rem}
+.xhead h1{font-family:var(--serif);font-weight:400;font-variation-settings:"opsz" 72;font-size:clamp(2.5rem,5.8vw,4.3rem);line-height:1.04;letter-spacing:-.012em;text-wrap:balance}
+.xlede{margin-top:22px;font-family:var(--serif);font-size:clamp(1.2rem,2vw,1.45rem);line-height:1.55;max-width:36rem}
+.xsec{padding:clamp(40px,6vw,72px) 0;border-top:1px solid rgba(184,153,90,.55)}
+.xsec h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.15;text-wrap:balance;margin-bottom:clamp(20px,3vw,32px)}
+.xsec > p{font-family:var(--serif);font-size:clamp(1.12rem,1.6vw,1.25rem);line-height:1.65;max-width:40rem}
+.xsec > p + p{margin-top:1em}
+.xsec .btn{margin-top:28px}
+.xend{padding-bottom:clamp(64px,9vw,112px)}
+
+.pillars{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);margin-top:8px}
+.pillars li{--d:0s;position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 clamp(10px,1.6vw,26px)}
+.pillars li:nth-child(2){--d:1.7s}
+.pillars li:nth-child(3){--d:3.4s}
+.ico{position:relative;z-index:1;display:grid;place-items:center;width:104px;height:104px;border-radius:50%}
+.ico .glyph{width:56px;height:56px}
+.ring{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg);overflow:visible}
+.ring circle{fill:none;stroke:var(--gold-ink);stroke-width:1;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:0}
+.pillars li:not(:last-child)::after{content:"";position:absolute;top:48px;left:calc(50% + 66px);width:calc(100% - 132px);height:8px;background:
+  radial-gradient(circle at 4px 4px,var(--gold-ink) 0 3.5px,transparent 4px) left/8px 8px no-repeat,
+  radial-gradient(circle at 4px 4px,var(--gold-ink) 0 3.5px,transparent 4px) right/8px 8px no-repeat,
+  radial-gradient(circle at 3px 4px,rgba(138,109,46,.8) 0 1.2px,transparent 1.7px) center/7px 8px repeat-x}
+.txt{margin-top:22px;width:100%;padding:2px clamp(6px,1vw,16px)}
+.pillars li + li .txt{border-left:1px solid rgba(184,153,90,.7)}
+.pillars h3{font-family:var(--serif);font-weight:500;font-size:clamp(1.15rem,1.7vw,1.4rem);line-height:1.22;text-wrap:balance}
+.pillars h3{font-weight:400;font-size:clamp(1.6rem,2.4vw,2rem);line-height:1.1}
+.pillars h3 .num{display:block;margin-bottom:8px;font-style:italic;font-size:1.05rem;letter-spacing:.04em;color:var(--gold-ink)}
+.pillars p{margin-top:12px;font-size:.98rem;font-weight:300;line-height:1.6;text-wrap:balance}
+.pillars.seq .ring circle{stroke-dashoffset:1}
+.pillars.seq .glyph,.pillars.seq .txt{opacity:0}
+.pillars.seq li:not(:last-child)::after{transform:scaleX(0);transform-origin:left center}
+.pillars.seq.go .ring circle{stroke-dashoffset:0;transition:stroke-dashoffset 1s cubic-bezier(.5,0,.2,1) var(--d)}
+.pillars.seq.go .glyph{opacity:1;transition:opacity .6s ease calc(var(--d) + .7s)}
+.pillars.seq.go .txt{opacity:1;transition:opacity .7s ease calc(var(--d) + .6s)}
+.pillars.seq.go li:not(:last-child)::after{transform:scaleX(1);transition:transform .8s linear calc(var(--d) + 1s)}
+
+.xsec > p.charter-lede{margin-bottom:clamp(8px,1.6vw,16px)}
+.charter{list-style:none;counter-reset:art;border-bottom:1px solid rgba(184,153,90,.55)}
+.charter > li{display:grid;grid-template-columns:minmax(0,14.5rem) minmax(0,1fr);gap:10px clamp(24px,4.4vw,64px);padding:clamp(24px,3.2vw,36px) 0;border-top:1px solid rgba(184,153,90,.55)}
+.charter h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.3rem,2vw,1.55rem);line-height:1.2;text-wrap:balance}
+.charter h3::before{counter-increment:art;content:counter(art);display:block;margin-bottom:6px;font-style:italic;font-size:1.05rem;letter-spacing:.04em;color:var(--gold-ink)}
+.cbody{max-width:38rem}
+.cbody p{font-size:1.02rem;font-weight:300;line-height:1.65}
+.cbody p + p{margin-top:.8em}
+.cbody p.big{font-family:var(--serif);font-weight:400;font-size:clamp(1.4rem,2.5vw,1.85rem);line-height:1.22;text-wrap:balance}
+.cbody p.pull{margin:clamp(18px,2.4vw,26px) 0;padding-left:18px;border-left:2px solid var(--gold-line);font-family:var(--serif);font-style:italic;font-size:clamp(1.2rem,2vw,1.5rem);line-height:1.35;color:var(--gold-ink)}
+.cbody p.note{font-size:.95rem;color:#34405a}
+.pack{list-style:none;margin:14px 0 16px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(20px,3vw,36px)}
+.pack li{padding:11px 0;border-top:1px solid rgba(184,153,90,.45);font-family:var(--serif);font-size:1.12rem;line-height:1.3}
+.rig{margin-top:14px;display:grid;gap:16px}
+.rig dt{font-family:var(--serif);font-weight:500;font-size:1.1rem;line-height:1.3}
+.rig dd{margin-top:3px;font-size:1rem;font-weight:300;line-height:1.6}
+.xsec > p.charter-end{margin-top:clamp(30px,4vw,46px);font-size:clamp(1.4rem,2.6vw,1.9rem);line-height:1.3;max-width:32rem;text-wrap:balance}
+
+@media (max-width:860px){
+  .pillars{grid-template-columns:1fr;gap:34px}
+  .pillars li:not(:last-child)::after{display:none}
+  .pillars li + li .txt{border-left:0}
+  .txt{margin-top:16px}
+  .charter > li{grid-template-columns:1fr}
+}
+@media (max-width:560px){.pack{grid-template-columns:1fr}}
+
+.ice-band{--ink:#fbf8f2;--dim:rgba(251,248,242,.76);--sf:#ffc24d;--warm:#d9c48f;position:relative;background:radial-gradient(120% 90% at 30% 58%,#0f211d 0%,#0a1613 52%,#060d0b 100%);color:var(--ink);color-scheme:dark;padding:clamp(56px,8vw,104px) 0 clamp(52px,7vw,88px);overflow:hidden}
+.ice-in{max-width:78rem;margin:0 auto;padding:0 clamp(20px,5vw,48px)}
+.ice-band :focus-visible{outline-color:var(--sf)}
+.ice-head h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.1rem,4.8vw,3.6rem);line-height:1.06;letter-spacing:-.01em;max-width:20ch;text-wrap:balance;margin:0 0 clamp(16px,2vw,22px)}
+.ice-lede{font-family:var(--serif);font-size:clamp(1.15rem,1.9vw,1.4rem);line-height:1.55;max-width:34rem;color:var(--dim)}
+.seen{list-style:none;display:flex;flex-wrap:wrap;gap:8px clamp(22px,3.4vw,44px);margin-top:clamp(26px,3.4vw,40px);font-family:var(--serif);font-style:italic;font-size:clamp(1.1rem,1.8vw,1.35rem);line-height:1.3;color:rgba(251,248,242,.92)}
+.horizon{margin-top:clamp(40px,5.4vw,68px);height:1px;background:linear-gradient(90deg,rgba(233,180,76,0),rgba(233,180,76,.65) 6%,rgba(233,180,76,.65) 94%,rgba(233,180,76,0));box-shadow:0 0 22px 1px rgba(233,180,76,.16)}
+
+.ice-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(28px,4vw,48px)}
+@media (min-width:1000px){.ice-grid{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);column-gap:clamp(40px,5vw,72px);align-items:start}}
+.deep-wrap{position:relative}
+.cap-down{position:absolute;left:0;top:14px;z-index:2;font-family:var(--serif);font-style:italic;font-size:1rem;color:var(--warm)}
+.deep{position:relative;width:100%;max-width:680px;margin:0 auto;aspect-ratio:860/800;container-type:inline-size}
+.deep .geo{position:absolute;inset:0;width:100%;height:100%;display:block}
+.deep canvas{position:absolute;left:-6.977%;top:0;width:113.954%;height:108.75%;display:block;-webkit-mask-image:linear-gradient(to bottom,#000 86%,transparent 100%);mask-image:linear-gradient(to bottom,#000 86%,transparent 100%)}
+.deep .geo{overflow:visible;pointer-events:none}
+.apex{position:absolute;left:50%;top:-4px;width:7px;height:7px;margin-left:-3.5px;border-radius:50%;background:#fff3d0;box-shadow:0 0 0 4px rgba(255,194,77,.18),0 0 22px 4px rgba(255,194,77,.55)}
+
+.geo *{fill:none;vector-effect:non-scaling-stroke}
+.geo .rim{stroke:rgba(251,248,242,.4);stroke-width:1}
+.geo .inner{stroke:rgba(251,248,242,.14);stroke-width:1}
+.geo .axis{stroke:rgba(251,248,242,.4);stroke-width:1.6;stroke-linecap:round;stroke-dasharray:.1 8}
+.geo .tk{stroke:rgba(251,248,242,.42);stroke-width:1}
+.geo .tk.l{stroke:rgba(255,194,77,.85)}
+.geo .dr{fill:rgba(251,248,242,.75);stroke:none}
+.geo .c0{fill:#fff;stroke:none}
+.geo .c1{stroke:rgba(255,194,77,.75);stroke-width:1}
+.geo .nc{stroke:rgba(251,248,242,.22);stroke-width:1;transition:stroke .3s ease,fill .3s ease}
+.deep.sel .nc.rel{stroke:rgba(233,180,76,.5)}
+.deep.sel .nc.on{stroke:var(--sf);fill:rgba(255,194,77,.055)}
+.geo .ch{stroke:#fbf8f2;stroke-opacity:.3;stroke-width:1;transition:opacity 1.4s ease calc(var(--i) * 80ms + .5s),stroke-opacity .3s ease,stroke-width .3s ease,stroke .3s ease}
+.deep.sel .ch{stroke-opacity:.06}
+.deep.sel .ch.on{stroke:var(--sf);stroke-opacity:1;stroke-width:1.7}
+
+.deep canvas{transition:opacity 2s ease}
+.geo .base{transition:opacity 1.6s ease}
+.nodes{list-style:none;position:absolute;inset:0;transition:opacity 1.2s ease .6s}
+.deep.pre canvas,.deep.pre .base,.deep.pre .ch,.deep.pre .nodes,.deep.pre .apex{opacity:0}
+.apex{transition:opacity 1.2s ease}
+
+.nodes li{position:absolute;left:var(--x);top:var(--y);width:0;height:0}
+.nodes button{position:absolute;left:0;top:0;width:44px;height:44px;margin:-22px 0 0 -22px;background:none;border:0;border-radius:50%;color:var(--ink);font:400 clamp(12.5px,2.3cqw,15.5px)/1.22 var(--sans);cursor:pointer;transition:opacity .3s ease}
+.dot{position:absolute;left:50%;top:50%;width:11px;height:11px;margin:-5.5px 0 0 -5.5px;border-radius:50%;background:var(--ink);transition:background .25s ease,box-shadow .25s ease}
+.nodes button::after{content:"";position:absolute;left:50%;top:50%;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;border:1px solid rgba(251,248,242,.5);transition:transform .3s ease,border-color .25s ease}
+.nodes button:hover::after{transform:scale(1.25);border-color:var(--sf)}
+.nodes button[aria-pressed=true] .dot{background:var(--sf);box-shadow:0 0 0 5px rgba(255,194,77,.16),0 0 22px 3px rgba(255,194,77,.6)}
+.nodes button[aria-pressed=true]::after{transform:scale(1.5);border-color:var(--sf)}
+.nodes button:focus-visible{outline:2px solid var(--sf);outline-offset:2px}
+.lab{position:absolute;text-shadow:0 0 8px #0a1613,0 0 3px #0a1613,0 0 14px #0a1613;transition:color .25s ease}
+.s-t .lab{left:50%;bottom:calc(50% + 20px);transform:translateX(-50%);width:max-content;max-width:9.5em;text-align:center}
+.s-b .lab{left:50%;top:calc(50% + 20px);transform:translateX(-50%);width:max-content;max-width:9.5em;text-align:center}
+.s-r .lab{left:calc(50% + 20px);top:50%;transform:translateY(-50%);white-space:nowrap}
+.s-l .lab{right:calc(50% + 20px);top:50%;transform:translateY(-50%);white-space:nowrap;text-align:right}
+.deep.sel .nodes button{opacity:.45}
+.deep.sel .nodes button.rel,.deep.sel .nodes button[aria-pressed=true]{opacity:1}
+.nodes button[aria-pressed=true] .lab{color:var(--sf)}
+
+.picker{display:none}
+
+.ice-detail{align-self:start;max-width:34rem;padding-top:clamp(0px,3vw,36px)}
+.idle{font-family:var(--serif);font-style:italic;font-size:1.25rem;line-height:1.5;color:var(--warm)}
+.sys{margin-bottom:38px}
+.js .sys{margin-bottom:0;animation:pin .55s ease both}
+@keyframes pin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.sys h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.8rem,2.8vw,2.3rem);line-height:1.1;color:var(--ink)}
+.sys .what{margin-top:10px;font-family:var(--serif);font-style:italic;font-size:1.08rem;line-height:1.5;color:var(--warm)}
+.sys .lead{margin-top:clamp(16px,2vw,22px);font-family:var(--serif);font-size:clamp(1.3rem,2.1vw,1.65rem);line-height:1.32;color:var(--ink);text-wrap:balance}
+.lead-meta{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;margin-top:10px;font-size:.9rem;color:var(--warm)}
+.proof{margin-top:clamp(18px,2.4vw,24px);border-top:1px solid rgba(233,180,76,.32);padding-top:14px}
+.proof summary{cursor:pointer;width:fit-content;font-family:var(--serif);font-size:1.08rem;color:var(--sf);text-underline-offset:4px}
+.links{list-style:none;margin-top:18px;display:grid;gap:22px}
+.links li{border-top:1px solid rgba(233,180,76,.2);padding-top:14px}
+.with{font-family:var(--serif);font-weight:500;font-size:1.15rem;color:var(--sf);text-underline-offset:4px}
+.links p{margin-top:8px;font-size:1rem;font-weight:300;line-height:1.62;color:rgba(251,248,242,.9)}
+.links .meta{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;font-size:.9rem;color:var(--warm)}
+.kind{color:var(--warm);font-weight:400}
+.cite{color:var(--ink);text-underline-offset:3px}
+
+.ice-foot{margin-top:clamp(44px,6vw,72px);padding-top:clamp(34px,5vw,52px)}
+.ice-foot::before{content:"";display:block;height:1px;margin-bottom:clamp(34px,5vw,52px);background:rgba(233,180,76,.28)}
+.ice-end{font-family:var(--serif);font-size:clamp(1.35rem,2.5vw,1.9rem);line-height:1.3;max-width:32rem;text-wrap:balance}
+.ctx{margin-top:24px;font-size:.92rem;font-weight:300;line-height:1.6;max-width:44rem;color:rgba(251,248,242,.7)}
+.refs{margin-top:16px;max-width:52rem}
+.refs summary{cursor:pointer;font-family:var(--serif);font-size:1.08rem;color:var(--sf);text-underline-offset:4px;width:fit-content}
+.refs ol{margin-top:14px;padding-left:1.6em;display:grid;gap:10px;font-size:.88rem;font-weight:300;line-height:1.55;color:rgba(251,248,242,.8)}
+.refs a{color:var(--ink);text-underline-offset:3px}
+
+@media (max-width:760px){
+  .nodes .lab,.cap-down{display:none}
+  .picker{display:grid;grid-template-columns:1fr 1fr;gap:8px;list-style:none;margin-top:18px}
+  .picker button{width:100%;min-height:46px;padding:10px 12px;border:1px solid rgba(233,180,76,.5);border-radius:10px;background:transparent;color:var(--ink);font:400 .96rem/1.2 var(--sans);text-align:center;cursor:pointer;transition:background .2s ease,color .2s ease,border-color .2s ease}
+  .picker button[aria-pressed=true]{background:var(--sf);border-color:var(--sf);color:#13213c}
+  .picker li:last-child{grid-column:1 / -1}
+}
+@media (prefers-reduced-motion:reduce){.deep canvas,.geo .base,.nodes,.apex,.geo .ch,.sys{transition:none!important;animation:none!important}}
+
+</style>
+</head>
+<body class="light">
+<header class="pagehead"><div class="topbar"><div class="brand"><a class="logo" href="index.html" aria-label="Alpha Omega Key, accueil"><span class="logo-a">AOK</span><span class="logo-sep"></span><span class="logo-n">Alpha<br>Omega Key</span></a><p class="tag">Body. Mind. Purpose.</p></div><nav class="sitenav" aria-label="Navigation principale"><a href="a-propos.html">À propos</a><a href="experience.html" aria-current="page">L’expérience</a><a href="faq.html">FAQ</a><a class="btn btn-s" href="index.html#inscription">Faire partie des premiers</a></nav></div></header>
+<main>
+<div class="wrap">
+  <div class="xhead">
+    <h1>L’expérience AOK</h1>
+    <p class="xlede">Une approche nutritionnelle qui commence par la compréhension de votre histoire, de votre physiologie et de vos besoins.</p>
+  </div>
+</div>
+
+<section class="ice-band" aria-labelledby="iceberg">
+  <div class="ice-in ice-head">
+    <h2 id="iceberg">Chaque ambition commence par un équilibre.</h2>
+    <p class="ice-lede">Ce que vous ressentez est la partie visible. Dessous, sept systèmes se parlent en continu.</p>
+    <ul class="seen"><li>Fatigue</li><li>Envies de sucre</li><li>Poids qui stagne</li><li>Sommeil léger</li><li>Humeur changeante</li><li>Ballonnements</li></ul>
+  </div>
+  <div class="horizon" aria-hidden="true"></div>
+  <div class="ice-in ice-grid">
+    <div class="deep-wrap">
+      <div class="deep" data-ice>
+        <p class="cap-down">Ce que nous lisons</p>
+        <canvas aria-hidden="true"></canvas>
+        <svg class="geo" viewBox="0 0 860 800" aria-hidden="true" focusable="false">
+          <g class="base">
+            <line class="axis" x1="430" y1="0" x2="430" y2="800"/>
+            <circle class="rim" cx="430" cy="390.15" r="387.15"/>
+            <circle class="inner" cx="430" cy="390.15" r="152.85"/>
+            <circle class="nc" data-k="inflammation" cx="430.0" cy="120.15" r="117.15"/><circle class="nc" data-k="cycle" cx="641.09" cy="221.81" r="117.15"/><circle class="nc" data-k="sommeil" cx="693.23" cy="450.23" r="117.15"/><circle class="nc" data-k="stockage" cx="547.15" cy="633.41" r="117.15"/><circle class="nc" data-k="satiete" cx="312.85" cy="633.41" r="117.15"/><circle class="nc" data-k="microbiote" cx="166.77" cy="450.23" r="117.15"/><circle class="nc" data-k="neuro" cx="218.91" cy="221.81" r="117.15"/>
+            <line class="tk l" x1="430.00" y1="19.00" x2="430.00" y2="3.00"/><line class="tk" x1="528.13" y1="23.92" x2="530.20" y2="16.19"/><line class="tk" x1="619.58" y1="61.80" x2="623.58" y2="54.87"/><line class="tk" x1="698.10" y1="122.05" x2="703.76" y2="116.39"/><line class="tk" x1="758.35" y1="200.58" x2="765.28" y2="196.58"/><line class="tk" x1="796.23" y1="292.02" x2="803.96" y2="289.95"/><line class="tk l" x1="801.15" y1="390.15" x2="817.15" y2="390.15"/><line class="tk" x1="796.23" y1="488.28" x2="803.96" y2="490.35"/><line class="tk" x1="758.35" y1="579.72" x2="765.28" y2="583.72"/><line class="tk" x1="698.10" y1="658.25" x2="703.76" y2="663.91"/><line class="tk" x1="619.58" y1="718.50" x2="623.58" y2="725.43"/><line class="tk" x1="528.13" y1="756.38" x2="530.20" y2="764.11"/><line class="tk l" x1="430.00" y1="761.30" x2="430.00" y2="777.30"/><line class="tk" x1="331.87" y1="756.38" x2="329.80" y2="764.11"/><line class="tk" x1="240.43" y1="718.50" x2="236.43" y2="725.43"/><line class="tk" x1="161.90" y1="658.25" x2="156.24" y2="663.91"/><line class="tk" x1="101.65" y1="579.72" x2="94.72" y2="583.72"/><line class="tk" x1="63.77" y1="488.28" x2="56.04" y2="490.35"/><line class="tk l" x1="58.85" y1="390.15" x2="42.85" y2="390.15"/><line class="tk" x1="63.77" y1="292.02" x2="56.04" y2="289.95"/><line class="tk" x1="101.65" y1="200.57" x2="94.72" y2="196.57"/><line class="tk" x1="161.90" y1="122.05" x2="156.24" y2="116.39"/><line class="tk" x1="240.42" y1="61.80" x2="236.42" y2="54.87"/><line class="tk" x1="331.87" y1="23.92" x2="329.80" y2="16.19"/>
+            <circle class="dr" cx="430.00" cy="290.15" r="1.7"/><circle class="dr" cx="455.88" cy="293.56" r="1.7"/><circle class="dr" cx="480.00" cy="303.55" r="1.7"/><circle class="dr" cx="500.71" cy="319.44" r="1.7"/><circle class="dr" cx="516.60" cy="340.15" r="1.7"/><circle class="dr" cx="526.59" cy="364.27" r="1.7"/><circle class="dr" cx="530.00" cy="390.15" r="1.7"/><circle class="dr" cx="526.59" cy="416.03" r="1.7"/><circle class="dr" cx="516.60" cy="440.15" r="1.7"/><circle class="dr" cx="500.71" cy="460.86" r="1.7"/><circle class="dr" cx="480.00" cy="476.75" r="1.7"/><circle class="dr" cx="455.88" cy="486.74" r="1.7"/><circle class="dr" cx="430.00" cy="490.15" r="1.7"/><circle class="dr" cx="404.12" cy="486.74" r="1.7"/><circle class="dr" cx="380.00" cy="476.75" r="1.7"/><circle class="dr" cx="359.29" cy="460.86" r="1.7"/><circle class="dr" cx="343.40" cy="440.15" r="1.7"/><circle class="dr" cx="333.41" cy="416.03" r="1.7"/><circle class="dr" cx="330.00" cy="390.15" r="1.7"/><circle class="dr" cx="333.41" cy="364.27" r="1.7"/><circle class="dr" cx="343.40" cy="340.15" r="1.7"/><circle class="dr" cx="359.29" cy="319.44" r="1.7"/><circle class="dr" cx="380.00" cy="303.55" r="1.7"/><circle class="dr" cx="404.12" cy="293.56" r="1.7"/>
+            <circle class="c1" cx="430" cy="390.15" r="15"/>
+            <circle class="c0" cx="430" cy="390.15" r="5.5"/>
+          </g>
+          <g class="net"><line class="ch" style="--i:0" data-a="sommeil" data-b="satiete" x1="693.23" y1="450.23" x2="312.85" y2="633.41"/><line class="ch" style="--i:1" data-a="sommeil" data-b="stockage" x1="693.23" y1="450.23" x2="547.15" y2="633.41"/><line class="ch" style="--i:2" data-a="sommeil" data-b="inflammation" x1="693.23" y1="450.23" x2="430.0" y2="120.15"/><line class="ch" style="--i:3" data-a="sommeil" data-b="cycle" x1="693.23" y1="450.23" x2="641.09" y2="221.81"/><line class="ch" style="--i:4" data-a="microbiote" data-b="inflammation" x1="166.77" y1="450.23" x2="430.0" y2="120.15"/><line class="ch" style="--i:5" data-a="microbiote" data-b="neuro" x1="166.77" y1="450.23" x2="218.91" y2="221.81"/><line class="ch" style="--i:6" data-a="microbiote" data-b="satiete" x1="166.77" y1="450.23" x2="312.85" y2="633.41"/><line class="ch" style="--i:7" data-a="microbiote" data-b="cycle" x1="166.77" y1="450.23" x2="641.09" y2="221.81"/><line class="ch" style="--i:8" data-a="inflammation" data-b="stockage" x1="430.0" y1="120.15" x2="547.15" y2="633.41"/><line class="ch" style="--i:9" data-a="inflammation" data-b="neuro" x1="430.0" y1="120.15" x2="218.91" y2="221.81"/><line class="ch" style="--i:10" data-a="cycle" data-b="neuro" x1="641.09" y1="221.81" x2="218.91" y2="221.81"/><line class="ch" style="--i:11" data-a="cycle" data-b="satiete" x1="641.09" y1="221.81" x2="312.85" y2="633.41"/><line class="ch" style="--i:12" data-a="cycle" data-b="stockage" x1="641.09" y1="221.81" x2="547.15" y2="633.41"/><line class="ch" style="--i:13" data-a="neuro" data-b="satiete" x1="218.91" y1="221.81" x2="312.85" y2="633.41"/><line class="ch" style="--i:14" data-a="satiete" data-b="stockage" x1="312.85" y1="633.41" x2="547.15" y2="633.41"/></g>
+        </svg>
+        <span class="apex" aria-hidden="true"></span>
+        <ul class="nodes"><li style="--x:50.000%;--y:15.019%"><button type="button" class="s-t" data-k="inflammation" aria-pressed="false" aria-controls="sys-inflammation"><span class="dot" aria-hidden="true"></span><span class="lab">Inflammation de bas grade</span></button></li><li style="--x:74.545%;--y:27.726%"><button type="button" class="s-r" data-k="cycle" aria-pressed="false" aria-controls="sys-cycle"><span class="dot" aria-hidden="true"></span><span class="lab">Cycle hormonal</span></button></li><li style="--x:80.608%;--y:56.279%"><button type="button" class="s-r" data-k="sommeil" aria-pressed="false" aria-controls="sys-sommeil"><span class="dot" aria-hidden="true"></span><span class="lab">Sommeil</span></button></li><li style="--x:63.622%;--y:79.176%"><button type="button" class="s-b" data-k="stockage" aria-pressed="false" aria-controls="sys-stockage"><span class="dot" aria-hidden="true"></span><span class="lab">Régulation du stockage</span></button></li><li style="--x:36.378%;--y:79.176%"><button type="button" class="s-b" data-k="satiete" aria-pressed="false" aria-controls="sys-satiete"><span class="dot" aria-hidden="true"></span><span class="lab">Satiété</span></button></li><li style="--x:19.392%;--y:56.279%"><button type="button" class="s-l" data-k="microbiote" aria-pressed="false" aria-controls="sys-microbiote"><span class="dot" aria-hidden="true"></span><span class="lab">Microbiote</span></button></li><li style="--x:25.455%;--y:27.726%"><button type="button" class="s-l" data-k="neuro" aria-pressed="false" aria-controls="sys-neuro"><span class="dot" aria-hidden="true"></span><span class="lab">Neurotransmission</span></button></li></ul>
+      </div>
+      <ul class="picker"><li><button type="button" data-k="inflammation" aria-pressed="false" aria-controls="sys-inflammation">Inflammation de bas grade</button></li><li><button type="button" data-k="cycle" aria-pressed="false" aria-controls="sys-cycle">Cycle hormonal</button></li><li><button type="button" data-k="sommeil" aria-pressed="false" aria-controls="sys-sommeil">Sommeil</button></li><li><button type="button" data-k="stockage" aria-pressed="false" aria-controls="sys-stockage">Régulation du stockage</button></li><li><button type="button" data-k="satiete" aria-pressed="false" aria-controls="sys-satiete">Satiété</button></li><li><button type="button" data-k="microbiote" aria-pressed="false" aria-controls="sys-microbiote">Microbiote</button></li><li><button type="button" data-k="neuro" aria-pressed="false" aria-controls="sys-neuro">Neurotransmission</button></li></ul>
+    </div>
+    <div class="ice-detail" aria-live="polite">
+      <p class="idle">Choisissez un système pour voir avec qui il communique.</p>
+      <article class="sys" id="sys-inflammation" data-k="inflammation"><h3>Inflammation de bas grade</h3><p class="what">Le système immunitaire qui reste un peu allumé, comme une veilleuse.</p><p class="lead">Le système immunitaire et le métabolisme sont étroitement liés : le bon fonctionnement de l’un dépend de l’autre.</p><p class="lead-meta"><span class="kind">Revue</span><a class="cite" href="#ref-9" aria-label="Source 9">source 9</a></p><details class="proof"><summary>Voir trois autres interconnexions documentées</summary><ul class="links"><li><a class="with" href="#sys-sommeil" data-go="sommeil">avec le sommeil</a><p>Sur 72 études, les troubles du sommeil vont de pair avec des marqueurs d’inflammation un peu plus élevés. Une privation de sommeil en laboratoire n’a pas fait varier ces marqueurs dans cette analyse.</p><p class="meta"><span class="kind">Méta-analyse, 72 études</span><a class="cite" href="#ref-3" aria-label="Source 3">source 3</a></p></li><li><a class="with" href="#sys-microbiote" data-go="microbiote">avec le microbiote</a><p>Chez la souris, un régime riche en graisses fait passer dans le sang un composant des bactéries de l’intestin. Administré seul, il a reproduit en partie la prise de poids et l’inflammation.</p><p class="meta"><span class="kind">Étude chez la souris</span><a class="cite" href="#ref-5" aria-label="Source 5">source 5</a></p></li><li><a class="with" href="#sys-neuro" data-go="neuro">avec la neurotransmission</a><p>Les voies de l’inflammation dialoguent avec les circuits du cerveau et ses messagers, ce qui peut modifier des comportements comme l’alerte et l’évitement.</p><p class="meta"><span class="kind">Revue</span><a class="cite" href="#ref-10" aria-label="Source 10">source 10</a></p></li></ul></details></article><article class="sys" id="sys-cycle" data-k="cycle"><h3>Cycle hormonal</h3><p class="what">Le rythme des hormones au fil du cycle et des grandes transitions de la vie.</p><p class="lead">Les hormones sexuelles interagissent avec la sérotonine et la dopamine, chez l’animal comme chez l’humain.</p><p class="lead-meta"><span class="kind">Revue</span><a class="cite" href="#ref-11" aria-label="Source 11">source 11</a></p><details class="proof"><summary>Voir quatre autres interconnexions documentées</summary><ul class="links"><li><a class="with" href="#sys-sommeil" data-go="sommeil">avec le sommeil</a><p>Le rythme jour-nuit du corps varie selon la phase du cycle. Les travailleuses postées rapportent plus souvent des cycles irréguliers.</p><p class="meta"><span class="kind">Revue</span><a class="cite" href="#ref-4" aria-label="Source 4">source 4</a></p></li><li><a class="with" href="#sys-microbiote" data-go="microbiote">avec le microbiote</a><p>Le microbiote participe à régler le taux d’œstrogènes en circulation. Selon cette revue, un microbiote moins varié pourrait le faire baisser.</p><p class="meta"><span class="kind">Revue</span><a class="cite" href="#ref-8" aria-label="Source 8">source 8</a></p></li><li><a class="with" href="#sys-satiete" data-go="satiete">avec la satiété</a><p>Les femmes mangent moins autour de l’ovulation, un effet attribué aux variations hormonales. Elles semblent manger plus de sucré en deuxième partie de cycle.</p><p class="meta"><span class="kind">Revue</span><a class="cite" href="#ref-12" aria-label="Source 12">source 12</a></p></li><li><a class="with" href="#sys-stockage" data-go="stockage">avec la régulation du stockage</a><p>Avant la ménopause, les femmes stockent davantage la graisse sous la peau, et les œstrogènes y contribuent. Après, le stockage se déplace vers la graisse viscérale, autour des organes.</p><p class="meta"><span class="kind">Revue</span><a class="cite" href="#ref-13" aria-label="Source 13">source 13</a></p></li></ul></details></article><article class="sys" id="sys-sommeil" data-k="sommeil"><h3>Sommeil</h3><p class="what">La durée, la qualité et la régularité de la nuit.</p><p class="lead">Après quatre nuits courtes, les cellules de graisse répondaient moins bien à l’insuline.</p><p class="lead-meta"><span class="kind">Essai randomisé, 7 adultes</span><a class="cite" href="#ref-2" aria-label="Source 2">source 2</a></p><details class="proof"><summary>Voir trois autres interconnexions documentées</summary><ul class="links"><li><a class="with" href="#sys-satiete" data-go="satiete">avec la satiété</a><p>Chez 12 jeunes hommes en bonne santé, deux nuits courtes se sont accompagnées d’une faim plus forte, surtout pour les aliments riches en glucides, comparé à deux nuits longues.</p><p class="meta"><span class="kind">Essai randomisé, 12 hommes</span><a class="cite" href="#ref-1" aria-label="Source 1">source 1</a></p></li><li><a class="with" href="#sys-inflammation" data-go="inflammation">avec l’inflammation de bas grade</a><p>Sur 72 études, les troubles du sommeil vont de pair avec des marqueurs d’inflammation un peu plus élevés. Une privation de sommeil en laboratoire n’a pas fait varier ces marqueurs dans cette analyse.</p><p class="meta"><span class="kind">Méta-analyse, 72 études</span><a class="cite" href="#ref-3" aria-label="Source 3">source 3</a></p></li><li><a class="with" href="#sys-cycle" data-go="cycle">avec le cycle hormonal</a><p>Le rythme jour-nuit du corps varie selon la phase du cycle. Les travailleuses postées rapportent plus souvent des cycles irréguliers.</p><p class="meta"><span class="kind">Revue</span><a class="cite" href="#ref-4" aria-label="Source 4">source 4</a></p></li></ul></details></article><article class="sys" id="sys-stockage" data-k="stockage"><h3>Régulation du stockage</h3><p class="what">La façon dont le corps range l’énergie, ou s’en sert.</p><p class="lead">Avant la ménopause, les femmes stockent davantage la graisse sous la peau. Après, le stockage se déplace autour des organes.</p><p class="lead-meta"><span class="kind">Revue</span><a class="cite" href="#ref-13" aria-label="Source 13">source 13</a></p><details class="proof"><summary>Voir trois autres interconnexions documentées</summary><ul class="links"><li><a class="with" href="#sys-sommeil" data-go="sommeil">avec le sommeil</a><p>Après quatre nuits courtes, les cellules de graisse de 7 adultes en bonne santé répondaient moins bien à l’insuline.</p><p class="meta"><span class="kind">Essai randomisé, 7 adultes</span><a class="cite" href="#ref-2" aria-label="Source 2">source 2</a></p></li><li><a class="with" href="#sys-inflammation" data-go="inflammation">avec l’inflammation de bas grade</a><p>Le système immunitaire et le métabolisme sont étroitement liés : le bon fonctionnement de l’un dépend de l’autre.</p><p class="meta"><span class="kind">Revue</span><a class="cite" href="#ref-9" aria-label="Source 9">source 9</a></p></li><li><a class="with" href="#sys-satiete" data-go="satiete">avec la satiété</a><p>Des circuits du cerveau, réglés par des hormones, ajustent dans la durée l’énergie absorbée à l’énergie dépensée.</p><p class="meta"><span class="kind">Revue</span><a class="cite" href="#ref-15" aria-label="Source 15">source 15</a></p></li></ul></details></article><article class="sys" id="sys-satiete" data-k="satiete"><h3>Satiété</h3><p class="what">Les signaux qui disent quand manger et quand s’arrêter.</p><p class="lead">Apporté au côlon d’adultes en surpoids, un acide gras fabriqué par le microbiote a augmenté deux hormones de satiété.</p><p class="lead-meta"><span class="kind">Essai randomisé et cellules humaines</span><a class="cite" href="#ref-7" aria-label="Source 7">source 7</a></p><details class="proof"><summary>Voir quatre autres interconnexions documentées</summary><ul class="links"><li><a class="with" href="#sys-sommeil" data-go="sommeil">avec le sommeil</a><p>Chez 12 jeunes hommes en bonne santé, deux nuits courtes se sont accompagnées d’une faim plus forte, surtout pour les aliments riches en glucides, comparé à deux nuits longues.</p><p class="meta"><span class="kind">Essai randomisé, 12 hommes</span><a class="cite" href="#ref-1" aria-label="Source 1">source 1</a></p></li><li><a class="with" href="#sys-cycle" data-go="cycle">avec le cycle hormonal</a><p>Les femmes mangent moins autour de l’ovulation, un effet attribué aux variations hormonales. Elles semblent manger plus de sucré en deuxième partie de cycle.</p><p class="meta"><span class="kind">Revue</span><a class="cite" href="#ref-12" aria-label="Source 12">source 12</a></p></li><li><a class="with" href="#sys-neuro" data-go="neuro">avec la neurotransmission</a><p>La sérotonine agit sur les centres de l’appétit du cerveau et influence la prise alimentaire et la dépense d’énergie.</p><p class="meta"><span class="kind">Revue</span><a class="cite" href="#ref-14" aria-label="Source 14">source 14</a></p></li><li><a class="with" href="#sys-stockage" data-go="stockage">avec la régulation du stockage</a><p>Des circuits du cerveau, réglés par des hormones, ajustent dans la durée l’énergie absorbée à l’énergie dépensée.</p><p class="meta"><span class="kind">Revue</span><a class="cite" href="#ref-15" aria-label="Source 15">source 15</a></p></li></ul></details></article><article class="sys" id="sys-microbiote" data-k="microbiote"><h3>Microbiote</h3><p class="what">Les milliards de micro-organismes de l’intestin, et ce qu’ils fabriquent.</p><p class="lead">Le microbiote participe à régler le taux d’œstrogènes en circulation.</p><p class="lead-meta"><span class="kind">Revue</span><a class="cite" href="#ref-8" aria-label="Source 8">source 8</a></p><details class="proof"><summary>Voir trois autres interconnexions documentées</summary><ul class="links"><li><a class="with" href="#sys-inflammation" data-go="inflammation">avec l’inflammation de bas grade</a><p>Chez la souris, un régime riche en graisses fait passer dans le sang un composant des bactéries de l’intestin. Administré seul, il a reproduit en partie la prise de poids et l’inflammation.</p><p class="meta"><span class="kind">Étude chez la souris</span><a class="cite" href="#ref-5" aria-label="Source 5">source 5</a></p></li><li><a class="with" href="#sys-neuro" data-go="neuro">avec la neurotransmission</a><p>Le microbiote et le cerveau communiquent par le nerf vague, le système immunitaire et le système nerveux de l’intestin. Une grande partie des résultats vient de l’animal.</p><p class="meta"><span class="kind">Revue</span><a class="cite" href="#ref-6" aria-label="Source 6">source 6</a></p></li><li><a class="with" href="#sys-satiete" data-go="satiete">avec la satiété</a><p>Les bactéries de l’intestin fabriquent du propionate à partir des fibres. Apporté au côlon, il a augmenté deux hormones de satiété et réduit la prise alimentaire chez des adultes en surpoids.</p><p class="meta"><span class="kind">Essai randomisé et cellules humaines</span><a class="cite" href="#ref-7" aria-label="Source 7">source 7</a></p></li></ul></details></article><article class="sys" id="sys-neuro" data-k="neuro"><h3>Neurotransmission</h3><p class="what">Les messagers chimiques du cerveau, comme la sérotonine et la dopamine.</p><p class="lead">Les voies de l’inflammation dialoguent avec les circuits du cerveau et peuvent modifier l’alerte et l’évitement.</p><p class="lead-meta"><span class="kind">Revue</span><a class="cite" href="#ref-10" aria-label="Source 10">source 10</a></p><details class="proof"><summary>Voir trois autres interconnexions documentées</summary><ul class="links"><li><a class="with" href="#sys-microbiote" data-go="microbiote">avec le microbiote</a><p>Le microbiote et le cerveau communiquent par le nerf vague, le système immunitaire et le système nerveux de l’intestin. Une grande partie des résultats vient de l’animal.</p><p class="meta"><span class="kind">Revue</span><a class="cite" href="#ref-6" aria-label="Source 6">source 6</a></p></li><li><a class="with" href="#sys-cycle" data-go="cycle">avec le cycle hormonal</a><p>Les hormones sexuelles interagissent avec les messagers du cerveau, comme la sérotonine et la dopamine, chez l’animal comme chez l’humain.</p><p class="meta"><span class="kind">Revue</span><a class="cite" href="#ref-11" aria-label="Source 11">source 11</a></p></li><li><a class="with" href="#sys-satiete" data-go="satiete">avec la satiété</a><p>La sérotonine agit sur les centres de l’appétit du cerveau et influence la prise alimentaire et la dépense d’énergie.</p><p class="meta"><span class="kind">Revue</span><a class="cite" href="#ref-14" aria-label="Source 14">source 14</a></p></li></ul></details></article>
+    </div>
+  </div>
+  <div class="ice-in ice-foot">
+    <p class="ice-end">Avant l’ambition, la réconciliation : remettre d’accord ces sept systèmes. C’est le point de départ de notre méthode.</p>
+    <p class="ctx">Contexte scientifique. Les phrases courtes résument. Chaque lien est détaillé, avec le type d’étude, dans la fiche de chaque système. Il décrit une association ou un mécanisme documenté. Une association ne prouve pas une causalité, et les résultats varient selon l’âge, le sexe et l’état de santé des personnes étudiées.</p>
+    <details class="refs"><summary>Voir les 15 sources</summary><ol><li id="ref-1" value="1">Spiegel K, Tasali E, Penev P, Van Cauter E. Brief communication: Sleep curtailment in healthy young men is associated with decreased leptin levels, elevated ghrelin levels, and increased hunger and appetite. <i>Ann Intern Med</i> 2004;141(11):846-850. <a href="https://doi.org/10.7326/0003-4819-141-11-200412070-00008" target="_blank" rel="noopener noreferrer">DOI<span class="sr"> (nouvel onglet)</span></a> · <a href="https://pubmed.ncbi.nlm.nih.gov/15583226/" target="_blank" rel="noopener noreferrer">PubMed 15583226<span class="sr"> (nouvel onglet)</span></a></li><li id="ref-2" value="2">Broussard JL, Ehrmann DA, Van Cauter E, Tasali E, Brady MJ. Impaired insulin signaling in human adipocytes after experimental sleep restriction: a randomized, crossover study. <i>Ann Intern Med</i> 2012;157(8):549-557. <a href="https://doi.org/10.7326/0003-4819-157-8-201210160-00005" target="_blank" rel="noopener noreferrer">DOI<span class="sr"> (nouvel onglet)</span></a> · <a href="https://pubmed.ncbi.nlm.nih.gov/23070488/" target="_blank" rel="noopener noreferrer">PubMed 23070488<span class="sr"> (nouvel onglet)</span></a></li><li id="ref-3" value="3">Irwin MR, Olmstead R, Carroll JE. Sleep disturbance, sleep duration, and inflammation: a systematic review and meta-analysis of cohort studies and experimental sleep deprivation. <i>Biol Psychiatry</i> 2016;80(1):40-52. <a href="https://doi.org/10.1016/j.biopsych.2015.05.014" target="_blank" rel="noopener noreferrer">DOI<span class="sr"> (nouvel onglet)</span></a> · <a href="https://pubmed.ncbi.nlm.nih.gov/26140821/" target="_blank" rel="noopener noreferrer">PubMed 26140821<span class="sr"> (nouvel onglet)</span></a></li><li id="ref-4" value="4">Baker FC, Driver HS. Circadian rhythms, sleep, and the menstrual cycle. <i>Sleep Med</i> 2007;8(6):613-622. <a href="https://doi.org/10.1016/j.sleep.2006.09.011" target="_blank" rel="noopener noreferrer">DOI<span class="sr"> (nouvel onglet)</span></a> · <a href="https://pubmed.ncbi.nlm.nih.gov/17383933/" target="_blank" rel="noopener noreferrer">PubMed 17383933<span class="sr"> (nouvel onglet)</span></a></li><li id="ref-5" value="5">Cani PD, Amar J, Iglesias MA, et al.. Metabolic endotoxemia initiates obesity and insulin resistance. <i>Diabetes</i> 2007;56(7):1761-1772. <a href="https://doi.org/10.2337/db06-1491" target="_blank" rel="noopener noreferrer">DOI<span class="sr"> (nouvel onglet)</span></a> · <a href="https://pubmed.ncbi.nlm.nih.gov/17456850/" target="_blank" rel="noopener noreferrer">PubMed 17456850<span class="sr"> (nouvel onglet)</span></a></li><li id="ref-6" value="6">Cryan JF, O’Riordan KJ, Cowan CSM, et al.. The microbiota-gut-brain axis. <i>Physiol Rev</i> 2019;99(4):1877-2013. <a href="https://doi.org/10.1152/physrev.00018.2018" target="_blank" rel="noopener noreferrer">DOI<span class="sr"> (nouvel onglet)</span></a> · <a href="https://pubmed.ncbi.nlm.nih.gov/31460832/" target="_blank" rel="noopener noreferrer">PubMed 31460832<span class="sr"> (nouvel onglet)</span></a></li><li id="ref-7" value="7">Chambers ES, Viardot A, Psichas A, et al.. Effects of targeted delivery of propionate to the human colon on appetite regulation, body weight maintenance and adiposity in overweight adults. <i>Gut</i> 2015;64(11):1744-1754. <a href="https://doi.org/10.1136/gutjnl-2014-307913" target="_blank" rel="noopener noreferrer">DOI<span class="sr"> (nouvel onglet)</span></a> · <a href="https://pubmed.ncbi.nlm.nih.gov/25500202/" target="_blank" rel="noopener noreferrer">PubMed 25500202<span class="sr"> (nouvel onglet)</span></a></li><li id="ref-8" value="8">Baker JM, Al-Nakkash L, Herbst-Kralovetz MM. Estrogen-gut microbiome axis: physiological and clinical implications. <i>Maturitas</i> 2017;103:45-53. <a href="https://doi.org/10.1016/j.maturitas.2017.06.025" target="_blank" rel="noopener noreferrer">DOI<span class="sr"> (nouvel onglet)</span></a> · <a href="https://pubmed.ncbi.nlm.nih.gov/28778332/" target="_blank" rel="noopener noreferrer">PubMed 28778332<span class="sr"> (nouvel onglet)</span></a></li><li id="ref-9" value="9">Hotamisligil GS. Inflammation and metabolic disorders. <i>Nature</i> 2006;444(7121):860-867. <a href="https://doi.org/10.1038/nature05485" target="_blank" rel="noopener noreferrer">DOI<span class="sr"> (nouvel onglet)</span></a> · <a href="https://pubmed.ncbi.nlm.nih.gov/17167474/" target="_blank" rel="noopener noreferrer">PubMed 17167474<span class="sr"> (nouvel onglet)</span></a></li><li id="ref-10" value="10">Miller AH, Raison CL. The role of inflammation in depression: from evolutionary imperative to modern treatment target. <i>Nat Rev Immunol</i> 2016;16(1):22-34. <a href="https://doi.org/10.1038/nri.2015.5" target="_blank" rel="noopener noreferrer">DOI<span class="sr"> (nouvel onglet)</span></a> · <a href="https://pubmed.ncbi.nlm.nih.gov/26711676/" target="_blank" rel="noopener noreferrer">PubMed 26711676<span class="sr"> (nouvel onglet)</span></a></li><li id="ref-11" value="11">Barth C, Villringer A, Sacher J. Sex hormones affect neurotransmitters and shape the adult female brain during hormonal transition periods. <i>Front Neurosci</i> 2015;9:37. <a href="https://doi.org/10.3389/fnins.2015.00037" target="_blank" rel="noopener noreferrer">DOI<span class="sr"> (nouvel onglet)</span></a> · <a href="https://pubmed.ncbi.nlm.nih.gov/25750611/" target="_blank" rel="noopener noreferrer">PubMed 25750611<span class="sr"> (nouvel onglet)</span></a></li><li id="ref-12" value="12">Asarian L, Geary N. Modulation of appetite by gonadal steroid hormones. <i>Philos Trans R Soc Lond B Biol Sci</i> 2006;361(1471):1251-1263. <a href="https://doi.org/10.1098/rstb.2006.1860" target="_blank" rel="noopener noreferrer">DOI<span class="sr"> (nouvel onglet)</span></a> · <a href="https://pubmed.ncbi.nlm.nih.gov/16815802/" target="_blank" rel="noopener noreferrer">PubMed 16815802<span class="sr"> (nouvel onglet)</span></a></li><li id="ref-13" value="13">Palmer BF, Clegg DJ. The sexual dimorphism of obesity. <i>Mol Cell Endocrinol</i> 2015;402:113-119. <a href="https://doi.org/10.1016/j.mce.2014.11.029" target="_blank" rel="noopener noreferrer">DOI<span class="sr"> (nouvel onglet)</span></a> · <a href="https://pubmed.ncbi.nlm.nih.gov/25578600/" target="_blank" rel="noopener noreferrer">PubMed 25578600<span class="sr"> (nouvel onglet)</span></a></li><li id="ref-14" value="14">Lam DD, Heisler LK. Serotonin and energy balance: molecular mechanisms and implications for type 2 diabetes. <i>Expert Rev Mol Med</i> 2007;9(5):1-24. <a href="https://doi.org/10.1017/S1462399407000245" target="_blank" rel="noopener noreferrer">DOI<span class="sr"> (nouvel onglet)</span></a> · <a href="https://pubmed.ncbi.nlm.nih.gov/17316471/" target="_blank" rel="noopener noreferrer">PubMed 17316471<span class="sr"> (nouvel onglet)</span></a></li><li id="ref-15" value="15">Schwartz MW, Woods SC, Porte D, Seeley RJ, Baskin DG. Central nervous system control of food intake. <i>Nature</i> 2000;404(6778):661-671. <a href="https://doi.org/10.1038/35007534" target="_blank" rel="noopener noreferrer">DOI<span class="sr"> (nouvel onglet)</span></a> · <a href="https://pubmed.ncbi.nlm.nih.gov/10766253/" target="_blank" rel="noopener noreferrer">PubMed 10766253<span class="sr"> (nouvel onglet)</span></a></li></ol></details>
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="xsec" aria-labelledby="guide">
+    <h2 id="guide">Ce qui guide notre approche</h2>
+    <ul class="pillars">
+    <li>
+      <span class="ico" aria-hidden="true"><svg class="ring" viewBox="0 0 104 104"><circle cx="52" cy="52" r="51.5" pathLength="1"/></svg><svg class="glyph" viewBox="0 0 64 40" fill="none" stroke="#8a6d2e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="height:34px"><path d="M2 22h14l6-14 9 28 7-20 4 6h20"/></svg></span>
+      <div class="txt"><h3><span class="num">01</span>Lire</h3><p>Nous identifions les signaux dominants de votre terrain biologique.</p></div>
+    </li>
+    <li>
+      <span class="ico" aria-hidden="true"><svg class="ring" viewBox="0 0 104 104"><circle cx="52" cy="52" r="51.5" pathLength="1"/></svg><svg class="glyph" viewBox="-50 -50 100 100" fill="#8a6d2e"><circle cx="-3.8" cy="3.4" r="2.48" opacity="0.99"/><circle cx="0.6" cy="-7.2" r="2.47" opacity="0.99"/><circle cx="5.4" cy="7.0" r="2.45" opacity="0.98"/><circle cx="-10.0" cy="-1.8" r="2.44" opacity="0.98"/><circle cx="9.6" cy="-6.1" r="2.42" opacity="0.97"/><circle cx="-3.2" cy="12.1" r="2.41" opacity="0.97"/><circle cx="-6.2" cy="-12.0" r="2.39" opacity="0.96"/><circle cx="13.5" cy="4.9" r="2.38" opacity="0.96"/><circle cx="-14.1" cy="5.8" r="2.36" opacity="0.95"/><circle cx="6.8" cy="-14.6" r="2.34" opacity="0.95"/><circle cx="5.1" cy="16.1" r="2.33" opacity="0.94"/><circle cx="-15.3" cy="-8.9" r="2.31" opacity="0.94"/><circle cx="18.0" cy="-3.9" r="2.30" opacity="0.93"/><circle cx="-11.0" cy="15.6" r="2.28" opacity="0.92"/><circle cx="-2.5" cy="-19.6" r="2.27" opacity="0.92"/><circle cx="15.6" cy="13.1" r="2.25" opacity="0.91"/><circle cx="-21.0" cy="0.9" r="2.23" opacity="0.91"/><circle cx="15.3" cy="-15.3" r="2.22" opacity="0.90"/><circle cx="-1.0" cy="22.2" r="2.20" opacity="0.90"/><circle cx="-14.6" cy="-17.5" r="2.19" opacity="0.89"/><circle cx="23.2" cy="3.1" r="2.17" opacity="0.89"/><circle cx="-19.6" cy="13.7" r="2.16" opacity="0.88"/><circle cx="5.4" cy="-23.9" r="2.14" opacity="0.88"/><circle cx="12.4" cy="21.7" r="2.12" opacity="0.87"/><circle cx="-24.3" cy="-7.8" r="2.11" opacity="0.86"/><circle cx="23.6" cy="-10.9" r="2.09" opacity="0.86"/><circle cx="-10.2" cy="24.4" r="2.08" opacity="0.85"/><circle cx="-9.1" cy="-25.4" r="2.06" opacity="0.85"/><circle cx="24.3" cy="12.8" r="2.05" opacity="0.84"/><circle cx="-27.0" cy="7.1" r="2.03" opacity="0.84"/><circle cx="15.4" cy="-23.9" r="2.02" opacity="0.83"/><circle cx="4.9" cy="28.4" r="2.00" opacity="0.83"/><circle cx="-23.2" cy="-17.9" r="1.98" opacity="0.82"/><circle cx="29.6" cy="-2.5" r="1.97" opacity="0.82"/><circle cx="-20.5" cy="22.1" r="1.95" opacity="0.81"/><circle cx="0.1" cy="-30.6" r="1.94" opacity="0.80"/><circle cx="20.8" cy="23.0" r="1.92" opacity="0.80"/><circle cx="-31.3" cy="-2.9" r="1.91" opacity="0.79"/><circle cx="25.4" cy="-19.3" r="1.89" opacity="0.79"/><circle cx="-5.8" cy="31.7" r="1.88" opacity="0.78"/><circle cx="-17.4" cy="-27.6" r="1.86" opacity="0.78"/><circle cx="31.9" cy="8.7" r="1.84" opacity="0.77"/><circle cx="-29.8" cy="15.3" r="1.83" opacity="0.77"/><circle cx="11.8" cy="-31.7" r="1.81" opacity="0.76"/><circle cx="12.9" cy="31.7" r="1.80" opacity="0.76"/><circle cx="-31.3" cy="-14.8" r="1.78" opacity="0.75"/><circle cx="33.4" cy="-10.3" r="1.77" opacity="0.75"/><circle cx="-17.9" cy="30.5" r="1.75" opacity="0.74"/><circle cx="-7.5" cy="-34.9" r="1.73" opacity="0.73"/><circle cx="29.4" cy="20.9" r="1.72" opacity="0.73"/><circle cx="-36.1" cy="4.5" r="1.70" opacity="0.72"/><circle cx="23.8" cy="-28.0" r="1.69" opacity="0.72"/><circle cx="1.4" cy="37.1" r="1.67" opacity="0.71"/><circle cx="-26.3" cy="-26.7" r="1.66" opacity="0.71"/><circle cx="37.8" cy="1.9" r="1.64" opacity="0.70"/><circle cx="-29.4" cy="24.3" r="1.62" opacity="0.70"/><circle cx="5.3" cy="-38.1" r="1.61" opacity="0.69"/><circle cx="22.0" cy="32.0" r="1.59" opacity="0.69"/><circle cx="-38.2" cy="-8.8" r="1.58" opacity="0.68"/><circle cx="34.4" cy="-19.5" r="1.56" opacity="0.68"/><circle cx="-12.3" cy="37.9" r="1.55" opacity="0.67"/><circle cx="-16.7" cy="-36.5" r="1.53" opacity="0.66"/><circle cx="37.3" cy="15.8" r="1.52" opacity="0.66"/><circle cx="-38.5" cy="13.6" r="1.50" opacity="0.65"/><circle cx="19.3" cy="-36.3" r="1.48" opacity="0.65"/><circle cx="10.4" cy="40.1" r="1.47" opacity="0.64"/><circle cx="-35.0" cy="-22.7" r="1.45" opacity="0.64"/><circle cx="41.5" cy="-6.9" r="1.44" opacity="0.63"/><circle cx="-26.1" cy="33.4" r="1.42" opacity="0.63"/><circle cx="-3.3" cy="-42.5" r="1.41" opacity="0.62"/><circle cx="31.4" cy="29.3" r="1.39" opacity="0.62"/><circle cx="-43.3" cy="-0.4" r="1.38" opacity="0.61"/><circle cx="32.4" cy="-29.1" r="1.36" opacity="0.60"/><circle cx="-4.3" cy="43.7" r="1.34" opacity="0.60"/><circle cx="-26.5" cy="-35.3" r="1.33" opacity="0.59"/><circle cx="43.7" cy="8.2" r="1.31" opacity="0.59"/><circle cx="-38.0" cy="23.7" r="1.30" opacity="0.58"/><circle cx="12.1" cy="-43.4" r="1.28" opacity="0.58"/><circle cx="20.5" cy="40.4" r="1.27" opacity="0.57"/><circle cx="-42.7" cy="-16.1" r="1.25" opacity="0.57"/><circle cx="42.6" cy="-17.1" r="1.23" opacity="0.56"/><circle cx="-20.0" cy="41.6" r="1.22" opacity="0.56"/><circle cx="-13.5" cy="-44.5" r="1.20" opacity="0.55"/><circle cx="40.2" cy="23.8" r="1.19" opacity="0.55"/><circle cx="-46.0" cy="9.6" r="1.17" opacity="0.54"/><circle cx="27.6" cy="-38.4" r="1.16" opacity="0.53"/><circle cx="5.7" cy="47.2" r="1.14" opacity="0.53"/><circle cx="-36.3" cy="-31.2" r="1.12" opacity="0.52"/><circle cx="48.1" cy="-1.5" r="1.11" opacity="0.52"/><circle cx="-34.6" cy="33.8" r="1.09" opacity="0.51"/><circle cx="2.7" cy="-48.6" r="1.08" opacity="0.51"/><circle cx="31.0" cy="37.9" r="1.06" opacity="0.50"/><circle cx="-48.7" cy="-7.0" r="1.05" opacity="0.50"/><circle cx="40.9" cy="-27.8" r="1.03" opacity="0.49"/><circle cx="-11.4" cy="48.4" r="1.02" opacity="0.49"/></svg></span>
+      <div class="txt"><h3><span class="num">02</span>Hiérarchiser</h3><p>Nous comprenons ce qui dérègle l’équilibre et ce qui doit être prioritaire.</p></div>
+    </li>
+    <li>
+      <span class="ico" aria-hidden="true"><svg class="ring" viewBox="0 0 104 104"><circle cx="52" cy="52" r="51.5" pathLength="1"/></svg><svg class="glyph" viewBox="-32 -32 64 64" fill="none" stroke="#8a6d2e" stroke-width="1.4"><circle r="9" opacity=".95"/><circle r="18" opacity=".6"/><circle r="28" opacity=".35"/><circle r="4.5" fill="#8a6d2e" stroke="none"/></svg></span>
+      <div class="txt"><h3><span class="num">03</span>Synchroniser</h3><p>Nous synchronisons le programme sur votre logique circadienne réelle.</p></div>
+    </li>
+  </ul>
+  </section>
+
+  <section class="xsec" aria-labelledby="inscr">
+    <h2 id="inscr">L’inscription</h2>
+    <p class="charter-lede">Ce que votre inscription implique, dans l’ordre où cela se passe.</p>
+    <ol class="charter">
+      <li><h3>Votre inscription</h3><div class="cbody">
+        <p>Vous laissez votre adresse email. Le prénom, le nom et votre profil sont facultatifs.</p>
+        <p>L’inscription est gratuite et ne vous engage à aucun achat. Un email de confirmation vous est envoyé&nbsp;: un clic valide votre inscription. Vous pouvez vous désinscrire à tout moment.</p>
+      </div></li>
+      <li><h3>La bibliothèque et la liste d’attente</h3><div class="cbody">
+        <p>Une fois votre inscription validée, vous entrez dans la bibliothèque de guides AOK&nbsp;: des guides à télécharger gratuitement, pour les particuliers et pour les professionnels. D’autres guides suivront.</p>
+        <p>Votre inscription vous place aussi sur la liste d’attente de NeuroKey. Nous vous prévenons par email à l’ouverture de l’Édition Fondatrice.</p>
+      </div></li>
+      <li><h3>L’Édition Fondatrice</h3><div class="cbody">
+        <p class="big">500 terrains. 500 expériences qui construisent la version suivante de la formule.</p>
+        <p class="pull">Les premières ne sont pas les plus rapides.<br>Ce sont les plus exigeantes.</p>
+        <p>Les terrains se réservent à l’ouverture de l’Édition Fondatrice. Quand les 500 terrains sont réservés, l’Édition Fondatrice ferme. Le prix de NeuroKey augmentera au lancement public.</p>
+        <p>Les Fondateurs bénéficient d’un accès prioritaire et de tarifs préférentiels sur toutes les futures références AOK.</p>
+      </div></li>
+      <li><h3>Le Protocole Complet</h3><div class="cbody">
+        <p>Le Protocole Complet comprend&nbsp;:</p>
+        <ul class="pack">
+          <li>NeuroKey α + Ω</li>
+          <li>Questionnaire santé</li>
+          <li>Rapport personnalisé</li>
+          <li>Lettre pour votre médecin</li>
+          <li>Support AOK pendant l’expérience</li>
+          <li>Accès à la communauté pionnière</li>
+        </ul>
+        <p class="note">Le détail de chaque élément est présenté à l’ouverture de l’Édition Fondatrice.</p>
+      </div></li>
+      <li><h3>L’équipe médicale référente</h3><div class="cbody">
+        <p>Nous constituons une équipe médicale référente, composée de professionnels de santé.</p>
+        <p>Ses membres seront présentés sur cette page, avec leur parcours, dès qu’ils auront confirmé leur participation. Aucun nom n’est publié avant cette confirmation.</p>
+      </div></li>
+      <li><h3>L’expérimentation et la mesure</h3><div class="cbody">
+        <p>Nous menons une expérimentation terrain afin de documenter des profils biologiques réels&nbsp;: bilans sanguins, observations semaine après semaine, avec l’engagement de publier ce qui fonctionne ou non.</p>
+        <p>Notre objectif est de mesurer.</p>
+      </div></li>
+      <li><h3>Notre rigueur</h3><div class="cbody">
+        <p>Avant publication, chaque contenu AOK est vérifié deux fois sur le fond scientifique.</p>
+        <dl class="rig">
+          <div><dt>Des sources que vous pouvez ouvrir.</dt><dd>Chaque étude citée est référencée sur PubMed, avec son identifiant.</dd></div>
+          <div><dt>Un niveau de preuve annoncé.</dt><dd>Méta-analyse, essai randomisé, étude observationnelle ou piste émergente&nbsp;: nous indiquons laquelle.</dd></div>
+          <div><dt>Une population précisée.</dt><dd>Sexe, âge et état de santé des personnes étudiées sont indiqués. Un résultat obtenu chez des hommes se relit avant de s’appliquer aux femmes.</dd></div>
+          <div><dt>Des erreurs corrigées en public.</dt><dd>Si nous identifions une erreur, nous la corrigeons sans attendre et nous le signalons.</dd></div>
+        </dl>
+      </div></li>
+    </ol>
+    <p class="charter-end">D’ici l’ouverture, il n’y a rien à faire. Nous vous prévenons par email.</p>
+  </section>
+
+  <section class="xsec xend" aria-labelledby="pros">
+    <h2 id="pros">Vous accompagnez des personnes&nbsp;?</h2>
+    <p>Nous aimerions échanger avec des endocrinologues, des gastro-entérologues, des naturopathes herboristes, ainsi que des praticiennes et praticiens de médecine chinoise, pour confronter ce que nous observons à leur pratique.</p>
+    <p>Si ces questions résonnent avec votre pratique, choisissez « Pro de santé ou de bien-être » à l’inscription, ou écrivez-nous à <a href="mailto:contact@alphaomegakey.fr">contact@alphaomegakey.fr</a>.</p>
+    <a class="btn" href="index.html#inscription">Faire partie des premiers <span aria-hidden="true">→</span></a>
+  </section>
+</div>
+</main>
+<footer class="sitefoot">
+
+<div class="foot-grid">
+  <div class="foot-brand"><a class="logo" href="index.html" aria-label="Alpha Omega Key, accueil"><span class="logo-a">AOK</span><span class="logo-sep"></span><span class="logo-n">Alpha<br>Omega Key</span></a><p class="tag">Body. Mind. Purpose.</p><p class="addr">Alpha Omega Key, Lyon, France</p></div>
+  <nav aria-label="Pages du site"><h2>Pages</h2><ul><li><a href="index.html">Accueil</a></li><li><a href="a-propos.html">À propos</a></li><li><a href="experience.html">L’expérience</a></li><li><a href="faq.html">FAQ</a></li></ul></nav>
+  <div><h2>Nous suivre</h2><ul>
+    <li><a class="soc" href="https://www.facebook.com/profile.php?id=61588789721095" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M13.2 19v-6.2h2.1l.35-2.5H13.2V8.8c0-.7.25-1.2 1.25-1.2h1.3V5.4c-.25 0-1-.1-1.9-.1-1.9 0-3.2 1.15-3.2 3.3v1.7H8.6v2.5h2.05V19z" fill="currentColor"/></svg><span>Facebook</span><span class="sr"> (s’ouvre dans un nouvel onglet)</span></a></li>
+    <li><a class="soc" href="https://www.instagram.com/alphaomegakey/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg><span>Instagram</span><span class="sr"> (s’ouvre dans un nouvel onglet)</span></a></li>
+  </ul></div>
+  <div><h2>Écrire</h2><p><a href="mailto:contact@alphaomegakey.fr">contact@alphaomegakey.fr</a></p></div>
+</div>
+<p class="legal">© 2026 Alpha Omega Key. <a href="confidentialite.html">Politique de confidentialité</a><button type="button" class="cc-open" data-cc-open hidden>Gérer mes cookies</button></p>
+</footer>
+<script>
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,pil=document.querySelector('.pillars');
+  if(!pil||reduce||!('IntersectionObserver' in window))return;
+  pil.classList.add('seq');
+  var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){pil.classList.add('go');io.disconnect()}},{rootMargin:'0px 0px -12% 0px',threshold:.12});
+  io.observe(pil);
+})();
+(function(){
+  var root=document.querySelector('.ice-band'); if(!root)return;
+  var deep=root.querySelector('.deep'), nodesEl=root.querySelector('.nodes'),
+      nodeBtns=[].slice.call(root.querySelectorAll('.nodes button')),
+      btns=[].slice.call(root.querySelectorAll('.nodes button, .picker button')),
+      panels=[].slice.call(root.querySelectorAll('.sys')), idle=root.querySelector('.idle'),
+      chords=[].slice.call(root.querySelectorAll('.ch')), circles=[].slice.call(root.querySelectorAll('.nc'));
+  var small=matchMedia('(max-width:760px)'), stacked=matchMedia('(max-width:999px)'), reduce=matchMedia('(prefers-reduced-motion: reduce)');
+  function onmq(m,f){m.addEventListener?m.addEventListener('change',f):m.addListener(f)}
+  root.classList.add('js'); document.documentElement.classList.add('js');
+  panels.forEach(function(p){p.hidden=true});
+  function lock(){ if('inert' in nodesEl){nodesEl.inert=small.matches}else{nodeBtns.forEach(function(b){b.tabIndex=small.matches?-1:0})} }
+  lock(); onmq(small,lock);
+
+  function linked(a,b){return chords.some(function(l){return (l.dataset.a===a&&l.dataset.b===b)||(l.dataset.a===b&&l.dataset.b===a)})}
+  var cur=null;
+  function pick(k){
+    cur=k; deep.classList.toggle('sel',!!k); idle.hidden=!!k;
+    btns.forEach(function(b){var on=b.dataset.k===k; b.setAttribute('aria-pressed',on?'true':'false'); b.classList.toggle('rel',!!k&&!on&&linked(k,b.dataset.k))});
+    circles.forEach(function(c){var on=c.dataset.k===k; c.classList.toggle('on',on); c.classList.toggle('rel',!!k&&!on&&linked(k,c.dataset.k))});
+    panels.forEach(function(p){p.hidden=p.dataset.k!==k});
+    chords.forEach(function(l){l.classList.toggle('on',!!k&&(l.dataset.a===k||l.dataset.b===k))});
+  }
+  function reveal(k){ var p=root.querySelector('#sys-'+k); if(p&&stacked.matches)p.scrollIntoView({block:'nearest',behavior:reduce.matches?'auto':'smooth'}) }
+  btns.forEach(function(b){b.addEventListener('click',function(){var k=b.dataset.k; pick(cur===k?null:k); if(cur)reveal(cur)})});
+  root.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[data-go]'); if(!a)return;
+    e.preventDefault(); pick(a.dataset.go);
+    var p=root.querySelector('#sys-'+a.dataset.go); if(p){p.setAttribute('tabindex','-1');p.focus({preventScroll:true});p.scrollIntoView({block:'nearest',behavior:reduce.matches?'auto':'smooth'})}
+  });
+  root.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a.cite'); if(!a)return;
+    var d=root.querySelector('.refs'); if(d)d.open=true;
+  });
+
+  /* ---- toile : poussière, plans translucides, orbites, balayage des 24 heures ---- */
+  var cv=deep.querySelector('canvas'), ctx=cv.getContext&&cv.getContext('2d');
+  if(!ctx){deep.classList.remove('pre');return}
+  var VBW=860, VBH=800, CX=430, CY=390.15, R=387.15, INNER=152.85, TAU=Math.PI*2, PADX=60, PADB=70;
+  function rng(a){return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+  var rnd=rng(20261227), dust=[], spray=[], i;
+  for(i=0;i<980;i++){var sp=rnd()<.72?16:58; dust.push({a:rnd()*TAU,r:R+(rnd()-.5)*sp+(rnd()<.35?rnd()*22:0),w:(rnd()-.5)*5e-5,p:1+rnd()*1.1,al:.3+rnd()*.6,ph:rnd()*TAU,g:rnd()<.12})}
+  for(i=0;i<110;i++){spray.push({a:rnd()*TAU,t0:rnd()*12000,life:7000+rnd()*6000,d:60+rnd()*70,p:.9+rnd()*.8})}
+  var dpr=1;
+  function size(){var w=cv.clientWidth,h=cv.clientHeight; dpr=Math.min(window.devicePixelRatio||1,2); cv.width=Math.round(w*dpr); cv.height=Math.round(h*dpr)}
+  function plane(x,y,r,rgb,al,hw){ctx.fillStyle='rgba('+rgb+','+al+')';ctx.beginPath();ctx.arc(x,y,r,0,TAU);ctx.fill();ctx.strokeStyle='rgba('+rgb+',.36)';ctx.lineWidth=hw;ctx.stroke()}
+  function glow(x,y,r,rgb,al){var g=ctx.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,'rgba('+rgb+','+al+')');g.addColorStop(1,'rgba('+rgb+',0)');ctx.fillStyle=g;ctx.beginPath();ctx.arc(x,y,r,0,TAU);ctx.fill()}
+  function draw(t){
+    var w=cv.clientWidth,h=cv.clientHeight; if(!w||!h)return;
+    if(cv.width!==Math.round(w*dpr))size();
+    var s=w/(VBW+2*PADX), hw=1/s, k, d, u, x, y;
+    ctx.setTransform(dpr*s,0,0,dpr*s,dpr*s*PADX,0); ctx.clearRect(-PADX,0,VBW+2*PADX,VBH+PADB); ctx.globalCompositeOperation='lighter';
+    /* deux plans qui se rapprochent : la réconciliation */
+    var a=Math.sin(t/5300), b=Math.sin(t/4100+1);
+    plane(CX-16+a*7,CY+5+b*4,130,'201,138,82',.065,hw);
+    plane(CX+16-a*7,CY-5-b*4,124,'158,204,199',.055,hw);
+    plane(CX-30-a*8,CY+3,70,'214,150,92',.07,hw);
+    plane(CX+30+a*8,CY-3,70,'168,214,208',.065,hw);
+    glow(CX,CY,64,'255,244,214',.24);
+    /* orbites */
+    ctx.lineWidth=hw; ctx.strokeStyle='rgba(251,248,242,.14)';
+    var orb=[[148,60,.5+t*1.1e-5],[148,60,2.1-t*.8e-5],[116,42,1.1+t*.6e-5]];
+    for(k=0;k<3;k++){ctx.beginPath();ctx.ellipse(CX,CY,orb[k][0],orb[k][1],orb[k][2],0,TAU);ctx.stroke()}
+    ctx.fillStyle='rgba(255,236,190,.9)';
+    for(k=0;k<3;k++){u=t*(.0003+k*.00012)+k*2;x=CX+orb[k][0]*Math.cos(u)*Math.cos(orb[k][2])-orb[k][1]*Math.sin(u)*Math.sin(orb[k][2]);y=CY+orb[k][0]*Math.cos(u)*Math.sin(orb[k][2])+orb[k][1]*Math.sin(u)*Math.cos(orb[k][2]);ctx.beginPath();ctx.arc(x,y,1.9,0,TAU);ctx.fill()}
+    /* poussière de l'anneau */
+    for(k=0;k<2;k++){
+      ctx.fillStyle=k?'rgb(255,200,100)':'rgb(251,248,242)';
+      for(i=0;i<dust.length;i++){d=dust[i]; if((!!d.g)!==(!!k))continue;
+        var an=d.a+d.w*t, rr=d.r+3*Math.sin(t*.0004+d.ph), tw=.72+.28*Math.sin(t*.0011+d.ph), sz=d.p*hw;
+        ctx.globalAlpha=d.al*tw; ctx.fillRect(CX+rr*Math.cos(an)-sz/2,CY+rr*Math.sin(an)-sz/2,sz,sz)}
+    }
+    ctx.fillStyle='rgb(251,248,242)';
+    for(i=0;i<spray.length;i++){d=spray[i]; u=((t+d.t0)%d.life)/d.life; var rs=R+6+u*d.d, sa=d.a+u*.05, sz2=d.p*hw;
+      ctx.globalAlpha=Math.sin(Math.PI*u)*.55; ctx.fillRect(CX+rs*Math.cos(sa)-sz2/2,CY+rs*Math.sin(sa)-sz2/2,sz2,sz2)}
+    ctx.globalAlpha=1;
+    /* balayage : une lumière fait le tour de l'anneau */
+    var head=-Math.PI/2+(t/52000)*TAU, N=44, span=1.15;
+    ctx.lineCap='round'; ctx.lineWidth=1.8*hw;
+    for(k=0;k<N;k++){ctx.strokeStyle='rgba(255,194,77,'+(Math.pow(1-k/N,2.2)*.7).toFixed(3)+')';ctx.beginPath();ctx.arc(CX,CY,R,head-span*(k+1)/N,head-span*k/N);ctx.stroke()}
+    x=CX+R*Math.cos(head); y=CY+R*Math.sin(head); glow(x,y,14,'255,194,77',.8);
+    ctx.fillStyle='rgb(255,240,200)'; ctx.beginPath(); ctx.arc(x,y,2.6,0,TAU); ctx.fill();
+    ctx.globalCompositeOperation='source-over';
+  }
+
+  var raf=0, last=0, on=false;
+  function frame(now){ if(!on)return; if(now-last>30){last=now;draw(now)} raf=requestAnimationFrame(frame) }
+  function start(){ if(on||reduce.matches||document.hidden)return; on=true; raf=requestAnimationFrame(frame) }
+  function stop(){ on=false; cancelAnimationFrame(raf) }
+  size(); draw(4000);
+  if(window.ResizeObserver)new ResizeObserver(function(){size();draw(on?performance.now():4000)}).observe(cv);
+  var seen=false;
+  if('IntersectionObserver' in window){
+    deep.classList.add('pre');
+    new IntersectionObserver(function(es){es.forEach(function(e){
+      if(e.isIntersecting){ if(!seen){seen=true;requestAnimationFrame(function(){deep.classList.remove('pre')})} start() } else stop()
+    })},{threshold:.2}).observe(deep);
+    document.addEventListener('visibilitychange',function(){document.hidden?stop():(seen&&start())});
+  }
+  root.__draw=draw;
+})();
+</script>
+<script src="consent.js" defer></script>
+</body>
+</html>

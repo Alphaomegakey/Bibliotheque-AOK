@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Politique de confidentialité · Alpha Omega Key</title>
+<meta name="description" content="Politique de confidentialité d’Alpha Omega Key : ce que collecte le formulaire d’inscription, les cookies et traceurs soumis à votre accord, qui reçoit les données, combien de temps elles sont gardées et comment exercer vos droits.">
+<meta property="og:title" content="Alpha Omega Key">
+<meta property="og:description" content="Politique de confidentialité d’Alpha Omega Key : ce que collecte le formulaire d’inscription, les cookies et traceurs soumis à votre accord, qui reçoit les données, combien de temps elles sont gardées et comment exercer vos droits.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0a1613">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Mrs+Saint+Delafield&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#0a1613; --night-2:#102320;
+  --gold:#e9b44c; --saffron:#ffc24d;
+  --ivory:#fbf8f2; --navy:#13213c;
+  --gold-ink:#8a6d2e; --gold-line:#b8995a;
+  --serif:"Newsreader","Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --sans:"Jost","Helvetica Neue",Arial,sans-serif;
+  --script:"Mrs Saint Delafield","Snell Roundhand","Segoe Script",cursive;
+  --win:clamp(40px,14.6vw,300px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--night);color:var(--ivory);font-family:var(--sans);font-weight:400;line-height:1.6;-webkit-font-smoothing:antialiased}
+body.light{background:var(--ivory);color:var(--navy);color-scheme:light}
+[hidden]{display:none!important}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--saffron);outline-offset:3px}
+body.light :focus-visible{outline-color:var(--navy)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.logo{display:inline-flex;align-items:center;gap:clamp(12px,1.6vw,20px);text-decoration:none;color:var(--gold)}
+.logo-a{font-weight:300;font-size:clamp(1.9rem,3.2vw,2.6rem);letter-spacing:.28em;line-height:1;padding-left:.1em}
+.logo-sep{width:1px;align-self:stretch;min-height:30px;background:currentColor;opacity:.7}
+.logo-n{font-weight:400;font-size:clamp(.62rem,.9vw,.76rem);letter-spacing:.34em;line-height:1.55;text-transform:uppercase;color:var(--ivory)}
+.tag{margin-top:10px;font-size:clamp(.62rem,.9vw,.76rem);letter-spacing:.34em;text-transform:uppercase;color:var(--ivory);opacity:.92}
+.light .logo{color:var(--navy)}
+.light .logo-n,.light .tag{color:var(--navy)}
+.light .logo-sep{opacity:.5}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:inherit;font-weight:500;font-size:1rem;color:#1c1608;background:var(--saffron);border:0;border-radius:8px;padding:0 26px;min-height:54px;cursor:pointer;text-decoration:none;white-space:nowrap;transition:background .2s,transform .2s}
+.btn:hover{background:#ffd07a}
+.btn:active{transform:translateY(1px)}
+.btn-s{min-height:42px;padding:0 18px;font-size:.92rem}
+
+.topbar{display:flex;justify-content:space-between;align-items:flex-start;gap:14px 32px;flex-wrap:wrap}
+.sitenav{display:flex;flex-wrap:wrap;align-items:center;gap:6px clamp(18px,2.4vw,34px);padding-top:6px}
+.sitenav a:not(.btn){font-size:.98rem;letter-spacing:.03em;text-decoration:none;padding:6px 0;border-bottom:1px solid transparent;transition:border-color .2s}
+.sitenav a:not(.btn):hover{border-bottom-color:currentColor}
+.sitenav a[aria-current=page]{border-bottom-color:var(--gold)}
+.light .sitenav a[aria-current=page]{border-bottom-color:var(--gold-line)}
+
+.join{background:var(--night-2);color:var(--ivory);color-scheme:dark;text-align:center;padding:clamp(48px,7vw,88px) clamp(20px,5vw,48px) clamp(44px,6vw,72px)}
+.join h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.8rem,3.4vw,2.6rem);line-height:1.15;text-wrap:balance}
+.join p.s{margin:14px auto 28px;max-width:30rem;font-weight:300;color:rgba(251,248,242,.85)}
+
+.sitefoot{background:var(--night-2);color:var(--ivory);color-scheme:dark}
+.foot-grid{max-width:1100px;margin:0 auto;padding:clamp(36px,5vw,56px) clamp(20px,5vw,40px) 28px;display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:32px clamp(24px,4vw,56px);border-top:1px solid rgba(233,180,76,.3)}
+.join + .foot-grid{border-top:1px solid rgba(233,180,76,.3)}
+.sitefoot .logo{color:var(--gold)}
+.sitefoot .logo-n,.sitefoot .tag{color:var(--ivory)}
+.foot-brand .addr{margin-top:18px;font-size:.92rem;font-weight:300;color:rgba(251,248,242,.78)}
+.foot-grid h2{font-family:var(--sans);font-weight:500;font-size:.9rem;letter-spacing:.04em;color:var(--gold);margin-bottom:12px}
+.foot-grid ul{list-style:none;display:grid;gap:4px}
+.foot-grid a{text-underline-offset:4px;font-weight:300}
+.foot-grid a:hover{text-decoration:underline}
+.soc{display:inline-flex;align-items:center;gap:10px;text-decoration:none;padding:5px 0}
+.soc svg{width:22px;height:22px;flex:none}
+.legal{max-width:1100px;margin:0 auto;padding:0 clamp(20px,5vw,40px) 36px;font-size:.82rem;font-weight:300;color:rgba(251,248,242,.6)}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+
+.legal a{text-underline-offset:3px}
+.cc-open{font:inherit;color:inherit;background:none;border:0;padding:0;margin-left:18px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.cc-open:focus-visible{outline:2px solid var(--saffron);outline-offset:3px}
+
+
+.pagehead{max-width:1100px;margin:0 auto;padding:clamp(22px,3vw,34px) clamp(18px,4vw,40px)}
+.wrap{max-width:62rem;margin:0 auto;padding:0 clamp(20px,5vw,48px)}
+.xhead{padding:clamp(44px,8vw,96px) 0 clamp(36px,5vw,60px);max-width:46rem}
+.xhead h1{font-family:var(--serif);font-weight:400;font-variation-settings:"opsz" 72;font-size:clamp(2.5rem,5.8vw,4.3rem);line-height:1.04;letter-spacing:-.012em;text-wrap:balance}
+.xlede{margin-top:22px;font-family:var(--serif);font-size:clamp(1.2rem,2vw,1.45rem);line-height:1.55;max-width:36rem}
+.xsec{padding:clamp(40px,6vw,72px) 0;border-top:1px solid rgba(184,153,90,.55)}
+.xsec h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.15;text-wrap:balance;margin-bottom:clamp(20px,3vw,32px)}
+.xsec > p{font-family:var(--serif);font-size:clamp(1.12rem,1.6vw,1.25rem);line-height:1.65;max-width:40rem}
+.xsec > p + p{margin-top:1em}
+.xsec .btn{margin-top:28px}
+.xend{padding-bottom:clamp(64px,9vw,112px)}
+
+
+.updated{margin-top:18px;font-family:var(--serif);font-style:italic;font-size:1.05rem;color:var(--gold-ink)}
+.brief{list-style:none;margin-top:4px;max-width:42rem;border-bottom:1px solid rgba(184,153,90,.55)}
+.brief li{padding:14px 0;border-top:1px solid rgba(184,153,90,.55);font-family:var(--serif);font-size:clamp(1.1rem,1.5vw,1.2rem);line-height:1.5}
+.xsec > p a,.xsec li a,.cbody a{text-underline-offset:3px}
+.xsec > p.after{margin-top:22px}
+.ptable{width:100%;border-collapse:collapse;margin-top:6px}
+.ptable th{padding:0 22px 10px 0;text-align:left;font-weight:500;font-size:.92rem;letter-spacing:.02em;color:var(--gold-ink);border-bottom:1px solid var(--gold-line)}
+.ptable td{padding:16px 22px 16px 0;vertical-align:top;border-top:1px solid rgba(184,153,90,.45);font-weight:300;font-size:1.02rem;line-height:1.6}
+.ptable tbody tr:first-child td{border-top:0}
+.ptable td:first-child{font-family:var(--serif);font-weight:400;font-size:1.12rem;line-height:1.35;width:24%}
+.ptable td:last-child,.ptable th:last-child{padding-right:0}
+.ptable.c3 td:nth-child(2){width:49%}
+.ptable.c4 td:nth-child(2){width:40%}
+.ptable.c4 td:nth-child(3){width:14%}
+.xsec > p + .ptable{margin-top:24px}
+.ptable td.nw{white-space:nowrap}
+.ptable td small{display:block;margin-top:4px;font-family:var(--sans);font-size:.88rem;color:#34405a}
+.rights{list-style:none;margin:6px 0 4px;max-width:40rem}
+.rights li{padding:10px 0 10px 22px;position:relative;font-family:var(--serif);font-size:1.12rem;line-height:1.45;border-top:1px solid rgba(184,153,90,.4)}
+.rights li::before{content:"";position:absolute;left:0;top:1.05em;width:8px;height:8px;border-radius:50%;background:var(--gold-ink)}
+.rights li:last-child{border-bottom:1px solid rgba(184,153,90,.4)}
+@media (max-width:720px){
+  .ptable,.ptable tbody,.ptable tr,.ptable td{display:block;width:100%}
+  .ptable thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .ptable tr{padding:16px 0;border-top:1px solid rgba(184,153,90,.55)}
+  .ptable tbody tr:first-child{border-top:0;padding-top:4px}
+  .ptable td,.ptable td:first-child{padding:0;border:0;width:100%}
+  .ptable td + td{margin-top:10px}
+  .ptable.c3 td:nth-child(2),.ptable.c4 td:nth-child(2),.ptable.c4 td:nth-child(3){width:100%}
+  .ptable td.nw{white-space:normal}
+  .ptable td[data-l]::before{content:attr(data-l);display:block;font-family:var(--sans);margin-bottom:2px;font-weight:500;font-size:.88rem;letter-spacing:.02em;color:var(--gold-ink)}
+}
+
+</style>
+</head>
+<body class="light">
+<header class="pagehead"><div class="topbar"><div class="brand"><a class="logo" href="index.html" aria-label="Alpha Omega Key, accueil"><span class="logo-a">AOK</span><span class="logo-sep"></span><span class="logo-n">Alpha<br>Omega Key</span></a><p class="tag">Body. Mind. Purpose.</p></div><nav class="sitenav" aria-label="Navigation principale"><a href="a-propos.html">À propos</a><a href="experience.html">L’expérience</a><a href="faq.html">FAQ</a><a class="btn btn-s" href="index.html#inscription">Faire partie des premiers</a></nav></div></header>
+<main>
+<div class="wrap">
+  <div class="xhead">
+    <h1>Politique de confidentialité</h1>
+    <p class="xlede">Ce que ce site collecte, pourquoi, qui le reçoit, combien de temps nous le gardons et ce que vous pouvez en faire.</p>
+    <p class="updated">Dernière mise à jour le 28 décembre 2026</p>
+  </div>
+
+  <section class="xsec" aria-labelledby="bref">
+    <h2 id="bref">En bref</h2>
+    <ul class="brief">
+      <li>Aujourd’hui, une seule information est obligatoire sur ce site&nbsp;: votre adresse email. Votre prénom, votre nom et votre profil sont facultatifs.</li>
+      <li>Aucune question de santé n’est posée ici, et nous ne collectons aucune donnée de santé.</li>
+      <li>Vos réponses sont enregistrées chez Mailchimp, aux États-Unis, pour vous écrire. Rien n’est vendu, et aucune de vos réponses n’est transmise à un réseau publicitaire.</li>
+      <li>Avec votre accord seulement, nous mesurons la fréquentation du site (Google Analytics) et nous suivons nos publicités sur Facebook et Instagram (pixel Meta). Sans votre accord, aucun de ces traceurs n’est activé.</li>
+      <li>Nous gardons vos données jusqu’à trois ans après votre dernier échange avec nous. Une simple demande suffit pour tout effacer avant.</li>
+    </ul>
+  </section>
+
+  <section class="xsec" aria-labelledby="resp">
+    <h2 id="resp">Qui est responsable</h2>
+    <p>Alpha Omega Key (AOK), à Lyon, en France, décide de ce qui est collecté et pourquoi. C’est le responsable du traitement au sens du RGPD. Pour toute question sur cette page ou sur vos données, écrivez à <a href="mailto:contact@alphaomegakey.fr">contact@alphaomegakey.fr</a>.</p>
+  </section>
+
+  <section class="xsec" aria-labelledby="collecte">
+    <h2 id="collecte">Ce que nous collectons, pourquoi, sur quelle base</h2>
+    <p>Tout vient du formulaire d’inscription. Rien n’est acheté, importé ou déduit d’ailleurs.</p>
+    <table class="ptable c3">
+      <thead><tr><th scope="col">Quoi</th><th scope="col">Pourquoi</th><th scope="col">Base légale</th></tr></thead>
+      <tbody>
+        <tr><td data-l="Quoi">Votre adresse email<small>obligatoire</small></td><td data-l="Pourquoi">Vous inscrire sur la liste d’attente de NeuroKey, vous envoyer l’email de confirmation et l’accès à la bibliothèque de guides, puis nos chroniques et nos nouvelles.</td><td data-l="Base légale">Votre consentement</td></tr>
+        <tr><td data-l="Quoi">Votre prénom et votre nom<small>facultatifs</small></td><td data-l="Pourquoi">Vous écrire en vous appelant par votre nom.</td><td data-l="Base légale">Votre consentement</td></tr>
+        <tr><td data-l="Quoi">Votre profil&nbsp;: à titre personnel, ou professionnel de santé ou de bien-être<small>facultatif</small></td><td data-l="Pourquoi">Adapter nos messages et, pour les professionnels, vous proposer des échanges avec AOK.</td><td data-l="Base légale">Votre consentement</td></tr>
+        <tr><td data-l="Quoi">Votre domaine d’expertise<small>facultatif, pour les professionnels</small></td><td data-l="Pourquoi">Connaître votre pratique avant de vous écrire.</td><td data-l="Base légale">Votre consentement</td></tr>
+        <tr><td data-l="Quoi">La date, l’heure et l’adresse IP de votre inscription et de sa confirmation</td><td data-l="Pourquoi">Pouvoir prouver, si on nous le demande, ce que vous avez accepté et quand.</td><td data-l="Base légale">Obligation légale (article 7 du RGPD)</td></tr>
+      </tbody>
+    </table>
+    <p class="after">Chaque champ facultatif peut rester vide, l’inscription fonctionne de la même façon. Le champ «&nbsp;domaine d’expertise&nbsp;» est un texte libre&nbsp;: indiquez votre métier ou votre spécialité, sans y écrire d’informations sur votre propre santé.</p>
+    <p>Nous ne suivons pas l’ouverture de nos emails. Les liens de nos emails peuvent passer par un lien de redirection de Mailchimp, qui permet de compter les clics sur chaque campagne.</p>
+  </section>
+
+  <section class="xsec" aria-labelledby="sante">
+    <h2 id="sante">Vos données de santé</h2>
+    <p>Le formulaire ne pose aucune question de santé, et nous ne collectons aujourd’hui aucune donnée de santé.</p>
+    <p>L’expérience NeuroKey prévoit plus tard un questionnaire santé et un rapport personnalisé. Avant la première question de santé, nous vous expliquerons ce qui est collecté, nous demanderons votre accord exprès, et cette page sera complétée.</p>
+  </section>
+
+  <section class="xsec" aria-labelledby="destinataires">
+    <h2 id="destinataires">Qui reçoit vos données</h2>
+    <p>Seuls les prestataires qui font fonctionner ce site et nos envois reçoivent des données, et Google Analytics et Meta uniquement si vous les acceptez dans le bandeau de cookies. Rien n’est vendu ni loué, et vos réponses au formulaire ne sont jamais partagées à des fins publicitaires.</p>
+    <table class="ptable">
+      <thead><tr><th scope="col">Qui</th><th scope="col">Ce qu’il reçoit</th><th scope="col">Où</th></tr></thead>
+      <tbody>
+        <tr><td data-l="Qui">Mailchimp<small>The Rocket Science Group LLC, groupe Intuit</small></td><td data-l="Ce qu’il reçoit">Les réponses du formulaire. Envoie nos emails, garde la liste et la preuve de votre consentement.</td><td class="nw" data-l="Où">États-Unis</td></tr>
+        <tr><td data-l="Qui">GitHub<small>groupe Microsoft</small></td><td data-l="Ce qu’il reçoit">Héberge les pages de ce site et enregistre l’adresse IP des visiteurs pour des raisons de sécurité. Les réponses du formulaire partent directement vers Mailchimp et ne passent pas par GitHub.</td><td class="nw" data-l="Où">États-Unis</td></tr>
+        <tr><td data-l="Qui">Google Fonts<small>Google</small></td><td data-l="Ce qu’il reçoit">Fournit les polices d’écriture du site. Reçoit l’adresse IP et les informations techniques de votre navigateur quand une page se charge.</td><td class="nw" data-l="Où">États-Unis</td></tr>
+        <tr><td data-l="Qui">Google Analytics<small>Google Ireland Limited, groupe Google</small></td><td data-l="Ce qu’il reçoit">Après votre accord&nbsp;: les pages consultées, le type d’appareil, la provenance de la visite et une localisation approximative. Jamais les réponses du formulaire.</td><td data-l="Où">UE et États-Unis</td></tr>
+        <tr><td data-l="Qui">Meta (Facebook et Instagram)<small>Meta Platforms Ireland Limited, groupe Meta</small></td><td data-l="Ce qu’il reçoit">Après votre accord&nbsp;: les pages consultées, l’événement «&nbsp;inscription&nbsp;» et des identifiants de votre navigateur, pour mesurer nos publicités et vous les montrer à nouveau. Jamais les réponses du formulaire.</td><td data-l="Où">UE et États-Unis</td></tr>
+      </tbody>
+    </table>
+    <p class="after">Mailchimp, GitHub, Google et Meta sont des sociétés américaines ou rattachées à des groupes américains. Mailchimp est certifiée au cadre de protection des données UE-États-Unis, avec les clauses contractuelles types de la Commission européenne en repli. Pour les trois autres, le transfert s’appuie sur ce même cadre ou, à défaut, sur ces clauses.</p>
+    <p>Vos réponses voyagent chiffrées jusqu’à Mailchimp (connexion HTTPS).</p>
+  </section>
+
+  <section class="xsec" aria-labelledby="duree">
+    <h2 id="duree">Combien de temps nous les gardons</h2>
+    <p>Votre adresse email, votre nom et votre profil sont gardés jusqu’à trois ans après votre dernier échange avec nous (une réponse à l’un de nos emails, une demande, une nouvelle inscription). C’est la durée de référence de la CNIL pour une personne qui s’intéresse à un service sans en être cliente. À l’échéance, ces données sont effacées.</p>
+    <p>Vous n’avez pas à attendre&nbsp;: demandez, et tout est effacé.</p>
+    <p>Si vous vous désinscrivez, nous cessons de vous écrire. Votre adresse peut rester enregistrée comme désinscrite, afin qu’elle ne soit pas réinscrite par erreur, jusqu’à ce que vous demandiez son effacement.</p>
+    <p>GitHub et Google conservent leurs propres journaux techniques selon leurs règles.</p>
+  </section>
+
+  <section class="xsec" aria-labelledby="droits">
+    <h2 id="droits">Vos droits</h2>
+    <p>Sur les données ci-dessus, vous pouvez à tout moment nous demander de&nbsp;:</p>
+    <ul class="rights">
+      <li>vous dire ce que nous détenons sur vous et vous en remettre une copie&nbsp;;</li>
+      <li>corriger ce qui est inexact&nbsp;;</li>
+      <li>tout effacer&nbsp;;</li>
+      <li>vous remettre vos données dans un format portable&nbsp;;</li>
+      <li>suspendre leur utilisation, sans les effacer&nbsp;;</li>
+      <li>prendre en compte votre retrait de consentement, qui arrête le traitement pour l’avenir sans remettre en cause ce qui a précédé&nbsp;;</li>
+      <li>suivre vos instructions sur le sort de vos données après votre décès.</li>
+    </ul>
+    <p class="after">Une seule adresse pour tout cela&nbsp;: <a href="mailto:contact@alphaomegakey.fr">contact@alphaomegakey.fr</a>. Nous répondons sous un mois. Nous pouvons vous demander de confirmer votre identité. Pour vous désinscrire, le lien se trouve en bas de chacun de nos emails.</p>
+    <p>Si notre réponse ne vous satisfait pas, vous pouvez saisir l’autorité française de protection des données, la <a href="https://www.cnil.fr/fr/agir" target="_blank" rel="noopener noreferrer">CNIL</a><span class="sr"> (s’ouvre dans un nouvel onglet)</span>.</p>
+  </section>
+
+  <section class="xsec" aria-labelledby="cookies">
+    <h2 id="cookies">Cookies et traceurs</h2>
+    <p>Sans votre accord, nous ne déposons aucun cookie et aucun outil de mesure ou de publicité n’est activé. À votre première visite, un bandeau vous propose d’accepter ou de refuser chaque catégorie, avec le même poids pour «&nbsp;Tout accepter&nbsp;» et «&nbsp;Tout refuser&nbsp;». Votre choix est mémorisé six mois, puis nous vous le redemandons.</p>
+    <table class="ptable c4">
+      <thead><tr><th scope="col">Traceur</th><th scope="col">À quoi il sert</th><th scope="col">Durée</th><th scope="col">Votre accord</th></tr></thead>
+      <tbody>
+        <tr><td data-l="Traceur">La mémoire de votre choix<small>stockage local du navigateur</small></td><td data-l="À quoi il sert">Retenir ce que vous avez accepté ou refusé.</td><td data-l="Durée">6 mois</td><td data-l="Votre accord">Aucun accord nécessaire</td></tr>
+        <tr><td data-l="Traceur">Google Analytics<small>cookies _ga et _ga_…</small></td><td data-l="À quoi il sert">Compter les visites et comprendre comment le site est utilisé.</td><td data-l="Durée">13 mois</td><td data-l="Votre accord">Sur accord</td></tr>
+        <tr><td data-l="Traceur">Pixel Meta<small>cookie _fbp</small></td><td data-l="À quoi il sert">Mesurer les inscriptions venues de nos publicités et vous les montrer à nouveau sur Facebook et Instagram.</td><td data-l="Durée">90 jours au plus</td><td data-l="Votre accord">Sur accord</td></tr>
+      </tbody>
+    </table>
+    <p class="after">Aucune réponse du formulaire n’est transmise à Google ni à Meta. Pour la collecte par le pixel, AOK et Meta Platforms Ireland sont responsables conjoints. Meta reste ensuite responsable de l’usage qu’il fait de ces données pour ses propres finalités.</p>
+    <p>Vous pouvez changer d’avis à tout moment avec le lien «&nbsp;Gérer mes cookies&nbsp;» en bas de chaque page. Retirer votre accord efface les cookies concernés.</p>
+    <p>Quand vous validez le formulaire, votre navigateur vous conduit sur une page de Mailchimp, qui peut utiliser ses propres cookies sous sa responsabilité. Les liens Facebook et Instagram ouvrent les sites de ces réseaux, qui appliquent leurs propres règles.</p>
+  </section>
+
+  <section class="xsec" aria-labelledby="age">
+    <h2 id="age">Âge</h2>
+    <p>La liste d’attente s’adresse aux adultes. Merci de ne pas vous inscrire avant 18 ans. Si nous apprenons qu’une inscription est celle d’une personne mineure, nous l’effaçons.</p>
+  </section>
+
+  <section class="xsec xend" aria-labelledby="modif">
+    <h2 id="modif">Modifications de cette page</h2>
+    <p>Cette page change quand nos pratiques changent, et la date en haut l’indique. Si un changement touche à ce que vous avez accepté, nous vous le demandons à nouveau.</p>
+  </section>
+</div>
+</main>
+<footer class="sitefoot">
+
+<div class="foot-grid">
+  <div class="foot-brand"><a class="logo" href="index.html" aria-label="Alpha Omega Key, accueil"><span class="logo-a">AOK</span><span class="logo-sep"></span><span class="logo-n">Alpha<br>Omega Key</span></a><p class="tag">Body. Mind. Purpose.</p><p class="addr">Alpha Omega Key, Lyon, France</p></div>
+  <nav aria-label="Pages du site"><h2>Pages</h2><ul><li><a href="index.html">Accueil</a></li><li><a href="a-propos.html">À propos</a></li><li><a href="experience.html">L’expérience</a></li><li><a href="faq.html">FAQ</a></li></ul></nav>
+  <div><h2>Nous suivre</h2><ul>
+    <li><a class="soc" href="https://www.facebook.com/profile.php?id=61588789721095" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M13.2 19v-6.2h2.1l.35-2.5H13.2V8.8c0-.7.25-1.2 1.25-1.2h1.3V5.4c-.25 0-1-.1-1.9-.1-1.9 0-3.2 1.15-3.2 3.3v1.7H8.6v2.5h2.05V19z" fill="currentColor"/></svg><span>Facebook</span><span class="sr"> (s’ouvre dans un nouvel onglet)</span></a></li>
+    <li><a class="soc" href="https://www.instagram.com/alphaomegakey/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg><span>Instagram</span><span class="sr"> (s’ouvre dans un nouvel onglet)</span></a></li>
+  </ul></div>
+  <div><h2>Écrire</h2><p><a href="mailto:contact@alphaomegakey.fr">contact@alphaomegakey.fr</a></p></div>
+</div>
+<p class="legal">© 2026 Alpha Omega Key. <a href="confidentialite.html">Politique de confidentialité</a><button type="button" class="cc-open" data-cc-open hidden>Gérer mes cookies</button></p>
+</footer>
+<script src="consent.js" defer></script>
+</body>
+</html>
